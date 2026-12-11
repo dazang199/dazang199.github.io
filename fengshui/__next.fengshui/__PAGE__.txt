@@ -4,7 +4,7 @@
 5:I[80492,["$3"],"ThemeProvider"]
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
-e:"/_next/static/chunks/27ta9cvd7j7-1.js"
+e:"/_next/static/chunks/0nutwfzvp2qtb.js"
 f:"/_next/static/chunks/1d98hzrq_uhey.js"
 10:I[6433,["$3","$e","$f"],"ModuleNav"]
 11:I[83796,["$3","$e","$f"],"default"]
@@ -32,7 +32,7 @@ a:[["children",{"s":"fengshui","h":96,"d":{"r":["$","$1","c",{"children":[null,[
 18:["$","br",null,{}]
 19:["$","$L2f",null,{"href":"/bazhai/","style":{"color":"var(--gold, #b8922a)"},"children":"八宅"}]
 1a:["$","$L2f",null,{"href":"/zibai/","style":{"color":"var(--gold, #b8922a)"},"children":"紫白飞星"}]
-1b:["$","script","script-0",{"src":"/_next/static/chunks/27ta9cvd7j7-1.js","async":true}]
+1b:["$","script","script-0",{"src":"/_next/static/chunks/0nutwfzvp2qtb.js","async":true}]
 1c:["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}]
 1d:["$","$L30",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
 24:["$","meta","9",{"property":"og:locale","content":"zh_CN"}]
