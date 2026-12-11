@@ -4,7 +4,7 @@
 5:I[80492,["$3"],"ThemeProvider"]
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
-b:"/_next/static/chunks/0fg_c4-4hv5lz.js"
+b:"/_next/static/chunks/2ifqmr82fm6yo.js"
 c:"/_next/static/chunks/1d98hzrq_uhey.js"
 d:I[6433,["$3","$b","$c"],"ModuleNav"]
 e:I[83796,["$3","$b","$c"],"default"]
@@ -25,7 +25,7 @@ a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$",
 f:["$","b",null,{"children":"《沈氏玄空学·论起星》（沈竹礽据章仲山《宅断》一脉，今日玄空飞星最通行的一家）"}]
 10:["$","$L1d",null,{"href":"/bazhai/","style":{"color":"var(--gold, #b8922a)"},"children":"八宅"}]
 11:["$","$L1d",null,{"href":"/zibai/","style":{"color":"var(--gold, #b8922a)"},"children":"紫白飞星"}]
-12:["$","script","script-0",{"src":"/_next/static/chunks/0fg_c4-4hv5lz.js","async":true,"nonce":"$undefined"}]
+12:["$","script","script-0",{"src":"/_next/static/chunks/2ifqmr82fm6yo.js","async":true,"nonce":"$undefined"}]
 13:["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true,"nonce":"$undefined"}]
 14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
 17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
