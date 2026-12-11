@@ -4,7 +4,7 @@
 5:I[80492,["$3"],"ThemeProvider"]
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
-b:"/_next/static/chunks/3gawo7rcfw6dv.js"
+b:"/_next/static/chunks/1zaut9b2rlj5g.js"
 c:"/_next/static/chunks/2tl497ydum9bo.js"
 d:I[6433,["$3","$b","$c"],"ModuleNav"]
 e:I[22016,["$3","$b","$c"],""]
@@ -27,7 +27,7 @@ f:["$","a",null,{"href":"#plates","className":"btn-ghost","style":{"fontSize":12
 11:["$","a",null,{"href":"#entry","className":"btn-ghost","style":{"fontSize":12,"padding":"9px 13px"},"children":"逐项录入"}]
 12:["$","$L1f",null,{}]
 13:["$","p",null,{"style":{"marginTop":18,"fontSize":11,"color":"var(--tx-3)","lineHeight":1.9},"children":"说明：本条所据为《神相全编》卷首「十观」、卷中「十二宫相论」「面三停」与《麻衣相法》卷一诸门， 皆属公版旧籍；各本用字互有出入（如「男女」一作「子女」、「奴仆」一作「仆役」）， 本站取通行一种，不作两本拼合。"}]
-14:["$","script","script-0",{"src":"/_next/static/chunks/3gawo7rcfw6dv.js","async":true,"nonce":"$undefined"}]
+14:["$","script","script-0",{"src":"/_next/static/chunks/1zaut9b2rlj5g.js","async":true,"nonce":"$undefined"}]
 15:["$","script","script-1",{"src":"/_next/static/chunks/2tl497ydum9bo.js","async":true,"nonce":"$undefined"}]
 16:["$","$L20",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
