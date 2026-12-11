@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,95590,t=>{"use strict";var n=t.i(43476);t.s(["PrintButton",0,function({label:t="打印 / 存为 PDF"}){return(0,n.jsx)("button",{onClick:()=>window.print(),className:"btn-ghost no-print",style:{fontSize:11.5},children:t})}])}]);
