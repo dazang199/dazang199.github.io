@@ -6,7 +6,7 @@
 7:I[37457,["$3"],"default"]
 e:"/_next/static/chunks/3q4v_73bs54i0.js"
 f:"/_next/static/chunks/1d98hzrq_uhey.js"
-10:"/_next/static/chunks/1618atj181qm0.js"
+10:"/_next/static/chunks/3m59c6fhjx2qp.js"
 11:I[6433,["$3","$e","$f","$10"],"ModuleNav"]
 12:I[83796,["$3","$e","$f","$10"],"default"]
 23:"ViewportBoundary"
@@ -37,7 +37,7 @@ a:[["children",{"s":"fengshui","h":96,"d":{"r":["$","$1","c",{"children":[null,[
 1d:["$","$L33",null,{"href":"/zibai/","style":{"color":"var(--gold, #b8922a)"},"children":"紫白飞星"}]
 1e:["$","script","script-0",{"src":"/_next/static/chunks/3q4v_73bs54i0.js","async":true}]
 1f:["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}]
-20:["$","script","script-2",{"src":"/_next/static/chunks/1618atj181qm0.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/3m59c6fhjx2qp.js","async":true}]
 21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
 28:["$","meta","9",{"property":"og:locale","content":"zh_CN"}]
 29:["$","meta","10",{"property":"og:type","content":"website"}]
