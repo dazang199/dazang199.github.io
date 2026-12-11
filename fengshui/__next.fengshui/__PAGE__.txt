@@ -6,7 +6,7 @@
 7:I[37457,["$3"],"default"]
 e:"/_next/static/chunks/2cw84k23m-kj-.js"
 f:"/_next/static/chunks/1d98hzrq_uhey.js"
-10:"/_next/static/chunks/0-hxs0hvy063g.js"
+10:"/_next/static/chunks/0ol9aplsdtf32.js"
 11:I[6433,["$3","$e","$f","$10"],"ModuleNav"]
 12:I[83796,["$3","$e","$f","$10"],"default"]
 29:"ViewportBoundary"
@@ -43,7 +43,7 @@ a:[["children",{"s":"fengshui","h":96,"d":{"r":["$","$1","c",{"children":[null,[
 23:["$","$L3a",null,{"href":"/zibai/","style":{"color":"var(--gold, #b8922a)"},"children":"紫白飞星"}]
 24:["$","script","script-0",{"src":"/_next/static/chunks/2cw84k23m-kj-.js","async":true}]
 25:["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}]
-26:["$","script","script-2",{"src":"/_next/static/chunks/0-hxs0hvy063g.js","async":true}]
+26:["$","script","script-2",{"src":"/_next/static/chunks/0ol9aplsdtf32.js","async":true}]
 27:["$","$L3b",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
 2e:["$","meta","8",{"property":"og:site_name","content":"紫微研究"}]
 2f:["$","meta","9",{"property":"og:locale","content":"zh_CN"}]
