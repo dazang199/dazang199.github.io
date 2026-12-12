@@ -4,7 +4,7 @@
 5:I[80492,["$3"],"ThemeProvider"]
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
-b:"/_next/static/chunks/1lhe9d57p58x_.js"
+b:"/_next/static/chunks/3wgrzz89lew83.js"
 c:"/_next/static/chunks/2tl497ydum9bo.js"
 d:I[6433,["$3","$b","$c"],"ModuleNav"]
 e:I[22016,["$3","$b","$c"],""]
@@ -29,7 +29,7 @@ f:["$","a",null,{"href":"#plates","className":"btn-ghost","style":{"fontSize":12
 13:["$","$Le",null,{"href":"/xiang/shuijing/","prefetch":false,"className":"btn-ghost","style":{"fontSize":12,"padding":"9px 13px"},"children":"水镜相法 · 气色"}]
 14:["$","$L21",null,{}]
 15:["$","p",null,{"style":{"marginTop":18,"fontSize":11,"color":"var(--tx-3)","lineHeight":1.9},"children":"说明：本条所据为《神相全编》卷首「十观」、卷中「十二宫相论」「面三停」与《麻衣相法》卷一诸门， 皆属公版旧籍；各本用字互有出入（如「男女」一作「子女」、「奴仆」一作「仆役」）， 本站取通行一种，不作两本拼合。"}]
-16:["$","script","script-0",{"src":"/_next/static/chunks/1lhe9d57p58x_.js","async":true,"nonce":"$undefined"}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/3wgrzz89lew83.js","async":true,"nonce":"$undefined"}]
 17:["$","script","script-1",{"src":"/_next/static/chunks/2tl497ydum9bo.js","async":true,"nonce":"$undefined"}]
 18:["$","$L22",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
 1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
