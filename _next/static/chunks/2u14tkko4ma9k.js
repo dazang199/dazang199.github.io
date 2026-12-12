@@ -50,7 +50,7 @@ td.num{font-size:13px;font-weight:600;text-align:center;width:62px}
 <div class="meta">
   <span>姓名：<b>${n(w)}</b></span>
   <span>${b?`性别取向：${n(b)}`:""}</span>
-  <span>加权得分：${h??"—"}</span>
+  <span>${"number"==typeof h?`加权得分：${h}`:""}</span>
   <span>${"改名"===r?"改名（固定一字只换一字）":"起名"}</span>
 </div>
 
