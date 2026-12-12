@@ -5,7 +5,7 @@
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
 c:"/_next/static/chunks/1t_f26a6-2ot4.js"
-d:"/_next/static/chunks/1ztchaf5ji9w4.js"
+d:"/_next/static/chunks/3vqcdf3wfkd4_.js"
 e:I[6433,["$3","$c","$d"],"ModuleNav"]
 f:I[22016,["$3","$c","$d"],""]
 17:"ViewportBoundary"
@@ -28,7 +28,7 @@ a:[["children",{"s":"yuanwen","h":512,"d":{"r":["$","$1","c",{"children":[null,[
 12:["$","$L1f",null,{}]
 13:["$","p",null,{"style":{"marginTop":18,"fontSize":11,"color":"var(--tx-3)","lineHeight":1.9},"children":"说明：底本为通行本《麻衣相法》（一题《麻衣先生神相编》），属公版旧籍；各本用字互有出入， 本页删去今人「释意」白话，只留旧文与诗诀，明显讹字已校，长段节录处标「※」。 原书卷三手足、掌纹、玉枕诸篇不涉面相，未录。"}]
 14:["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}]
-15:["$","script","script-1",{"src":"/_next/static/chunks/1ztchaf5ji9w4.js","async":true,"nonce":"$undefined"}]
+15:["$","script","script-1",{"src":"/_next/static/chunks/3vqcdf3wfkd4_.js","async":true,"nonce":"$undefined"}]
 16:["$","$L20",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 22:I[27201,["$3"],"IconMark"]

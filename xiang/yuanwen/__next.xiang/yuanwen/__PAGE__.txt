@@ -5,7 +5,7 @@
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
 10:"/_next/static/chunks/1t_f26a6-2ot4.js"
-11:"/_next/static/chunks/1ztchaf5ji9w4.js"
+11:"/_next/static/chunks/3vqcdf3wfkd4_.js"
 12:I[6433,["$3","$10","$11"],"ModuleNav"]
 13:I[22016,["$3","$10","$11"],""]
 14:I[14148,["$3","$10","$11"],"XiangCanon"]
@@ -25,7 +25,7 @@ a:[["children",{"s":"xiang","h":96,"d":{"r":["$","$1","c",{"children":[null,["$"
 29:I[97367,["$3"],"OutletBoundary"]
 2b:I[27201,["$3"],"IconMark"]
 15:["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true}]
-16:["$","script","script-1",{"src":"/_next/static/chunks/1ztchaf5ji9w4.js","async":true}]
+16:["$","script","script-1",{"src":"/_next/static/chunks/3vqcdf3wfkd4_.js","async":true}]
 17:["$","$L29",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
 1e:["$","meta","9",{"property":"og:locale","content":"zh_CN"}]
 1f:["$","meta","10",{"property":"og:type","content":"website"}]
