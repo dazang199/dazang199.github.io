@@ -4,9 +4,9 @@
 5:I[80492,["$3"],"ThemeProvider"]
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
-e:"/_next/static/chunks/3jfbuhpwzoctj.js"
+e:"/_next/static/chunks/0ic6yh2gc9wmt.js"
 f:"/_next/static/chunks/1d98hzrq_uhey.js"
-10:"/_next/static/chunks/3jdjk2qz-5xxn.js"
+10:"/_next/static/chunks/3ahh3ngvqxf0_.js"
 11:I[6433,["$3","$e","$f","$10"],"ModuleNav"]
 12:I[83796,["$3","$e","$f","$10"],"default"]
 2c:"ViewportBoundary"
@@ -44,9 +44,9 @@ a:[["children",{"s":"fengshui","h":96,"d":{"r":["$","$1","c",{"children":[null,[
 24:["$","br",null,{}]
 25:["$","$L3d",null,{"href":"/bazhai/","style":{"color":"var(--gold, #b8922a)"},"children":"八宅"}]
 26:["$","$L3d",null,{"href":"/zibai/","style":{"color":"var(--gold, #b8922a)"},"children":"紫白飞星"}]
-27:["$","script","script-0",{"src":"/_next/static/chunks/3jfbuhpwzoctj.js","async":true}]
+27:["$","script","script-0",{"src":"/_next/static/chunks/0ic6yh2gc9wmt.js","async":true}]
 28:["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}]
-29:["$","script","script-2",{"src":"/_next/static/chunks/3jdjk2qz-5xxn.js","async":true}]
+29:["$","script","script-2",{"src":"/_next/static/chunks/3ahh3ngvqxf0_.js","async":true}]
 2a:["$","$L3e",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@3f"}]}]
 31:["$","meta","8",{"property":"og:site_name","content":"紫微研究"}]
 32:["$","meta","9",{"property":"og:locale","content":"zh_CN"}]
