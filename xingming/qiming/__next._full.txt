@@ -4,7 +4,7 @@
 5:I[80492,["$3"],"ThemeProvider"]
 6:I[39756,["$3"],"default"]
 7:I[37457,["$3"],"default"]
-c:"/_next/static/chunks/1csiyqksi8iih.js"
+c:"/_next/static/chunks/30ni_rwug0ynd.js"
 d:"/_next/static/chunks/2u14tkko4ma9k.js"
 e:I[6433,["$3","$c","$d"],"ModuleNav"]
 14:"ViewportBoundary"
@@ -25,7 +25,7 @@ a:[["children",{"s":"qiming","h":512,"d":{"r":["$","$1","c",{"children":[null,["
 9:C
 f:["$","$L1c",null,{}]
 10:["$","p",null,{"style":{"marginTop":22,"fontSize":11,"color":"var(--tx-3)","lineHeight":1.9},"children":["与 ",["$","$L1d",null,{"href":"/xingming/","style":{"color":"var(--gold, #b8922a)"},"children":"姓名学主页"}]," 的分工：主页是\"拿现成的名字来剖\"， 可以把笔画手改、看五格与生肖；这一页是\"从零排名字\"，按条件从字库里筛，筛完照样给全套五格。 两页用的是同一套笔画与 81 数，结果对得上。"]}]
-11:["$","script","script-0",{"src":"/_next/static/chunks/1csiyqksi8iih.js","async":true,"nonce":"$undefined"}]
+11:["$","script","script-0",{"src":"/_next/static/chunks/30ni_rwug0ynd.js","async":true,"nonce":"$undefined"}]
 12:["$","script","script-1",{"src":"/_next/static/chunks/2u14tkko4ma9k.js","async":true,"nonce":"$undefined"}]
 13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
 16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
