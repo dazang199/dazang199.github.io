@@ -6,24 +6,24 @@
 7:I[37457,["$3"],"default"]
 e:"/_next/static/chunks/2cw84k23m-kj-.js"
 f:"/_next/static/chunks/1d98hzrq_uhey.js"
-10:"/_next/static/chunks/0ol9aplsdtf32.js"
+10:"/_next/static/chunks/1i36lfs3n8bxl.js"
 11:I[6433,["$3","$e","$f","$10"],"ModuleNav"]
 12:I[83796,["$3","$e","$f","$10"],"default"]
-29:"ViewportBoundary"
-2a:I[97367,["$3"],"$29"]
-2b:"MetadataBoundary"
-2c:I[97367,["$3"],"$2b"]
-2d:"$Sreact.suspense"
+2c:"ViewportBoundary"
+2d:I[97367,["$3"],"$2c"]
+2e:"MetadataBoundary"
+2f:I[97367,["$3"],"$2e"]
+30:"$Sreact.suspense"
 :HL["/_next/static/chunks/0k9s8j11y8sy7.css","style"]
 2:T4b0,(function(){var kill=function(n){if(!n)return false;if(n.nodeType===8){if(String(n.data||'').indexOf('hosted on Netlify')>-1){n.parentNode&&n.parentNode.removeChild(n);return true;}return false;}if(n.nodeType!==1)return false;var tag=n.nodeName;if(tag==='SCRIPT'){var s=n.getAttribute('src')||'';if(/\.netlify\/scripts\/|\/hud\b/.test(s)){n.parentNode&&n.parentNode.removeChild(n);return true;}return false;}if(tag==='IFRAME'){var u=n.getAttribute('src')||'';if(/netlify\.(com|app)/.test(u)||n.hasAttribute('data-netlify')){n.parentNode&&n.parentNode.removeChild(n);return true;}return false;}return false;};var scan=function(){var a=document.querySelectorAll('script[src*=".netlify/scripts"],iframe');for(var i=0;i<a.length;i++)kill(a[i]);};try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var ad=ms[i].addedNodes;for(var j=0;j<ad.length;j++){if(!kill(ad[j])){var e=ad[j];if(e&&e.querySelectorAll){var sub=e.querySelectorAll('script[src*=".netlify/scripts"],iframe');for(var k=0;k<sub.length;k++)kill(sub[k]);}}}}}).observe(document,{childList:true,subtree:true});}catch(e){}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',scan);}else{scan();}})();9:X
 c:X
 c:C
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L11",null,{"active":"fengshui"}],["$","div",null,{"className":"eyebrow","children":"ZHU ZHAI FENG SHUI ／ 玄空 · 形峦"}],["$","h1",null,{"className":"page-h1","children":"住宅风水"}],["$","p",null,{"className":"page-lede","children":["讲住宅风水，客户真正会追问的只有三件事：",["$","b",null,{"children":"这房子坐什么向、门开在哪、床和灶摆哪"}],"。 玄空飞星回答前两件（坐向定盘、定各方吉凶），形峦与户型回答第三件（门、床、灶、卫怎么落）。 这一页把两套都做成能算、能指给客户看的：飞星盘逐宫飞布、每宫点开有判读；户型问题按\"看得见的现象\"排， 每条都给出设计上的处理手法——不是让你背口诀，是让你在方案会上说得出依据。"]}],["$","$L12",null,{}],["$","p",null,{"style":{"marginTop":22,"fontSize":11,"color":"var(--tx-3)","lineHeight":1.9},"children":["口径与边界：运盘按当运星入中顺飞洛书（中→乾→兑→艮→离→坎→坤→震→巽）；山盘、向盘各以坐山、向首所在宫的运盘星入中， 按该山元龙阴阳顺逆飞（天元乾坤艮巽阳、子午卯酉阴；地元甲庚壬丙阳、辰戌丑未阴；人元寅申巳亥阳、癸丁乙辛阴）。 正向取每山正中 9°，超出为兼向。兼向与五黄按",["$","b",null,{"children":"《沈氏玄空学·论起星》（沈竹礽据章仲山《宅断》一脉，今日玄空飞星最通行的一家）"}],"起替卦： 取山/向所在宫运星，找回该星本宫同元龙之山，依坤壬乙诀（子癸甲申用一、坤壬乙卯未用二、戌乾亥辰巽巳用六、艮丙辛酉丑用七、寅午庚丁用九）取替星入中， 阳顺阴逆；山向宫值五黄则\"无替可寻\"，仍五入中、按本山向阴阳飞。盘面可切\"替卦／下卦\"对照，每一步推演都写在盘上方。 各家细节仍有出入（中州派、无常派与沈氏略有不同），本页只用沈氏一路，遇到争议大的宅，建议再请同行按自己师承复核。","$L13","$L14","同出沈氏《论城门》：城门取向首两旁之宫（洛书环上左右两邻），与向首合先天生成数（一六、二七、三八、四九）者为正城门，另一方为副城门； 再取该宫运星回本宫、按与向同元之山定顺逆飞，当运星落到该宫即\"城门得令\"。这一支我拿沈氏原书所列的","$L15","（一四运巽正坤副、二八运巽、三六运坤、五七九不用）与","$L16","（一四不用、五七九运辰正未副、三六运辰、二八运未）两张成表逐运对过， 九个运全部对上，才敢放到页面上。城门在实地要落到具体物件上：门、窗、阳台、通廊、水景，缺了气口就只有方位没有用。","$L17","$L18","：年星按紫白（当上年星入中顺飞）算，与宅盘逐宫并排看——宅盘定\"这一方本来旺不旺\"，年星定\"今年这一方又被什么压住\"。 五黄、二黑到门、到床、到灶，是装修动土与摆放最该避开的三处，页面直接列出今年要在哪几方收手。","$L19","$L1a","是给谈方案用的：把客户说的\"门在这儿、床摆那边、灶在这头、书桌靠窗、阳台朝南\"分别落到宫位，五处各出两句——一句讲这一方在宅盘上本来是什么气（当旺、生气、退气、失气）， 一句讲今年紫白又压了什么、这一年先别动哪里。门与阳台以向星看纳气，床与灶以山星看人丁健康，书桌看一白四绿，判法固定、可复核；话术按\"传统取象 + 施工手法\"写，方便你直接照着报价和排期。","$L1b","$L1c","：两派本来各说各话——玄空论运与坐向，管时效与财气；八宅论宅卦与命卦，管\"这一方对这个人合不合\"。这里不硬合成一套\"综合评分\"，只给分工与分档： 两派都点头的是","$L1d","，做主力空间；玄空旺而八宅不吉的是","$L1e","，做门、玄关、阳台这类纳气动线，不做长卧；八宅吉而玄空失气的是","$L1f","，做卧室、书桌、沙发这类久留处； 两派都不看好的是","$L20","，留给卫生间、储藏、设备间。填上客户出生年与性别，还会标出他命卦的四吉方。取舍口径写明是\"纳气听玄空、久留听八宅\"，这是通行处理，不是古法原文。","$L21","另可与 ","$L22","、","$L23"," 对看：八宅看命卦配宅，玄空看运与坐向， 两套结论不一致是常态，取能落地的那条。本页只讲方法与可算部分，不代断吉凶，结构与安全一律听规范与鉴定。"]}]]}],["$L24","$L25","$L26"],"$L27"]}],"p":"$@28","v":null,"s":"$9"}}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L11",null,{"active":"fengshui"}],["$","div",null,{"className":"eyebrow","children":"ZHU ZHAI FENG SHUI ／ 玄空 · 形峦"}],["$","h1",null,{"className":"page-h1","children":"住宅风水"}],["$","p",null,{"className":"page-lede","children":["讲住宅风水，客户真正会追问的只有三件事：",["$","b",null,{"children":"这房子坐什么向、门开在哪、床和灶摆哪"}],"。 玄空飞星回答前两件（坐向定盘、定各方吉凶），形峦与户型回答第三件（门、床、灶、卫怎么落）。 这一页把两套都做成能算、能指给客户看的：飞星盘逐宫飞布、每宫点开有判读；户型问题按\"看得见的现象\"排， 每条都给出设计上的处理手法——不是让你背口诀，是让你在方案会上说得出依据。"]}],["$","$L12",null,{}],["$","p",null,{"style":{"marginTop":22,"fontSize":11,"color":"var(--tx-3)","lineHeight":1.9},"children":["口径与边界：运盘按当运星入中顺飞洛书（中→乾→兑→艮→离→坎→坤→震→巽）；山盘、向盘各以坐山、向首所在宫的运盘星入中， 按该山元龙阴阳顺逆飞（天元乾坤艮巽阳、子午卯酉阴；地元甲庚壬丙阳、辰戌丑未阴；人元寅申巳亥阳、癸丁乙辛阴）。 正向取每山正中 9°，超出为兼向。兼向与五黄按",["$","b",null,{"children":"《沈氏玄空学·论起星》（沈竹礽据章仲山《宅断》一脉，今日玄空飞星最通行的一家）"}],"起替卦： 取山/向所在宫运星，找回该星本宫同元龙之山，依坤壬乙诀（子癸甲申用一、坤壬乙卯未用二、戌乾亥辰巽巳用六、艮丙辛酉丑用七、寅午庚丁用九）取替星入中， 阳顺阴逆；山向宫值五黄则\"无替可寻\"，仍五入中、按本山向阴阳飞。盘面可切\"替卦／下卦\"对照，每一步推演都写在盘上方。 各家细节仍有出入（中州派、无常派与沈氏略有不同），本页只用沈氏一路，遇到争议大的宅，建议再请同行按自己师承复核。","$L13","$L14","同出沈氏《论城门》：城门取向首两旁之宫（洛书环上左右两邻），与向首合先天生成数（一六、二七、三八、四九）者为正城门，另一方为副城门； 再取该宫运星回本宫、按与向同元之山定顺逆飞，当运星落到该宫即\"城门得令\"。这一支我拿沈氏原书所列的","$L15","（一四运巽正坤副、二八运巽、三六运坤、五七九不用）与","$L16","（一四不用、五七九运辰正未副、三六运辰、二八运未）两张成表逐运对过， 九个运全部对上，才敢放到页面上。城门在实地要落到具体物件上：门、窗、阳台、通廊、水景，缺了气口就只有方位没有用。","$L17","$L18","：年星按紫白（当上年星入中顺飞）算，与宅盘逐宫并排看——宅盘定\"这一方本来旺不旺\"，年星定\"今年这一方又被什么压住\"。 五黄、二黑到门、到床、到灶，是装修动土与摆放最该避开的三处，页面直接列出今年要在哪几方收手。","$L19","$L1a","是给谈方案用的：把客户说的\"门在这儿、床摆那边、灶在这头、书桌靠窗、阳台朝南\"分别落到宫位，五处各出两句——一句讲这一方在宅盘上本来是什么气（当旺、生气、退气、失气）， 一句讲今年紫白又压了什么、这一年先别动哪里。门与阳台以向星看纳气，床与灶以山星看人丁健康，书桌看一白四绿，判法固定、可复核；话术按\"传统取象 + 施工手法\"写，方便你直接照着报价和排期。","$L1b","$L1c","：两派本来各说各话——玄空论运与坐向，管时效与财气；八宅论宅卦与命卦，管\"这一方对这个人合不合\"。这里不硬合成一套\"综合评分\"，只给分工与分档： 两派都点头的是","$L1d","，做主力空间；玄空旺而八宅不吉的是","$L1e","，做门、玄关、阳台这类纳气动线，不做长卧；八宅吉而玄空失气的是","$L1f","，做卧室、书桌、沙发这类久留处； 两派都不看好的是","$L20","，留给卫生间、储藏、设备间。填上客户出生年与性别，还会标出他命卦的四吉方。取舍口径写明是\"纳气听玄空、久留听八宅\"，这是通行处理，不是古法原文。","$L21","$L22","：传一张平面图（截图或 CAD 导出的图都行），先选\"向首在图上的方向\"，然后在图上点门、床、灶、书桌、阳台的位置，按","$L23","的口径自动读宫位并出判读——图上点位相对宅心的方向定宫，一宫 45°。 图只在浏览器里显示，不上传服务器。要精确到二十四山，仍得在实地用罗盘量；图上分宫解决的是\"客户发来一张图，你先说得出大概在哪一宫\"。","$L24","另可与 ","$L25","、","$L26"," 对看：八宅看命卦配宅，玄空看运与坐向， 两套结论不一致是常态，取能落地的那条。本页只讲方法与可算部分，不代断吉凶，结构与安全一律听规范与鉴定。"]}]]}],["$L27","$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$9"}}]]
 a:[["children",{"s":"fengshui","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0k9s8j11y8sy7.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3uloos1pcvkr5.js","async":true}]],["$","html",null,{"lang":"zh-CN","data-theme":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen","children":[["$","$L4",null,{}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"住宅风水 · 玄空飞星与户型形煞｜三元九运、二十四山、下卦替卦、城门诀、流年叠加、断事清单"}],["$","meta","1",{"name":"description","content":"按坐山度数与年份起玄空飞星盘：三元九运、二十四山元龙阴阳、运盘山盘向盘逐宫飞布、双星组合判读；兼向与五黄按《沈氏玄空学》坤壬乙诀起替卦，逐步写出推演；另算城门诀（正/副城门得令与否）、当年紫白叠宅盘，并给门·床·灶·桌·阳台五处的断事宜忌清单，再与八宅游年逐宫互校分四级，附 32 条形煞户型自查与设计化解手法。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 倪海厦, 紫微斗数全集, 紫微斗数全书, 骨髓赋, 命盘, 命理, 14主星, 12宫位"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"紫微命盘 · 倪海厦正宗紫微斗数"}],["$","meta","6",{"property":"og:description","content":"基于倪海厦正宗紫微斗数体系，AI深度解读您的命盘格局、大限流年、感情事业财富健康全方位解析"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],"$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36"]}]}],null]}],null]}],"p":"$@37","v":null,"s":"$9"}},"a":"$@38","u":"$@39","b":"R1ckg92Xa4ZmkDDd91dyx"}
-3a:I[22016,["$3","$e","$f","$10"],""]
-3b:I[97367,["$3"],"OutletBoundary"]
-3d:I[27201,["$3"],"IconMark"]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0k9s8j11y8sy7.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3uloos1pcvkr5.js","async":true}]],["$","html",null,{"lang":"zh-CN","data-theme":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-screen","children":[["$","$L4",null,{}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"住宅风水 · 玄空飞星与户型形煞｜三元九运、二十四山、下卦替卦、城门诀、流年叠加、断事清单"}],["$","meta","1",{"name":"description","content":"按坐山度数与年份起玄空飞星盘：三元九运、二十四山元龙阴阳、运盘山盘向盘逐宫飞布、双星组合判读；兼向与五黄按《沈氏玄空学》坤壬乙诀起替卦，逐步写出推演；另算城门诀（正/副城门得令与否）、当年紫白叠宅盘，并给门·床·灶·桌·阳台五处的断事宜忌清单，再与八宅游年逐宫互校分四级，附 32 条形煞户型自查与设计化解手法。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 倪海厦, 紫微斗数全集, 紫微斗数全书, 骨髓赋, 命盘, 命理, 14主星, 12宫位"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"紫微命盘 · 倪海厦正宗紫微斗数"}],["$","meta","6",{"property":"og:description","content":"基于倪海厦正宗紫微斗数体系，AI深度解读您的命盘格局、大限流年、感情事业财富健康全方位解析"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],"$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39"]}]}],null]}],null]}],"p":"$@3a","v":null,"s":"$9"}},"a":"$@3b","u":"$@3c","b":"R1ckg92Xa4ZmkDDd91dyx"}
+3d:I[22016,["$3","$e","$f","$10"],""]
+3e:I[97367,["$3"],"OutletBoundary"]
+40:I[27201,["$3"],"IconMark"]
 13:["$","br",null,{}]
 14:["$","b",null,{"children":"城门诀"}]
 15:["$","b",null,{"children":"子山午向"}]
@@ -39,27 +39,30 @@ a:[["children",{"s":"fengshui","h":96,"d":{"r":["$","$1","c",{"children":[null,[
 1f:["$","b",null,{"children":"三级方"}]
 20:["$","b",null,{"children":"四级方"}]
 21:["$","br",null,{}]
-22:["$","$L3a",null,{"href":"/bazhai/","style":{"color":"var(--gold, #b8922a)"},"children":"八宅"}]
-23:["$","$L3a",null,{"href":"/zibai/","style":{"color":"var(--gold, #b8922a)"},"children":"紫白飞星"}]
-24:["$","script","script-0",{"src":"/_next/static/chunks/2cw84k23m-kj-.js","async":true}]
-25:["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}]
-26:["$","script","script-2",{"src":"/_next/static/chunks/0ol9aplsdtf32.js","async":true}]
-27:["$","$L3b",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
-2e:["$","meta","8",{"property":"og:site_name","content":"紫微研究"}]
-2f:["$","meta","9",{"property":"og:locale","content":"zh_CN"}]
-30:["$","meta","10",{"property":"og:type","content":"website"}]
-31:["$","meta","11",{"name":"twitter:card","content":"summary"}]
-32:["$","meta","12",{"name":"twitter:title","content":"紫微命盘 · 倪海厦正宗紫微斗数"}]
-33:["$","meta","13",{"name":"twitter:description","content":"基于倪海厦正宗紫微斗数体系，AI深度解读您的命盘格局、大限流年、感情事业财富健康全方位解析"}]
-34:["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}]
-35:["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}]
-36:["$","$L3d","16",{}]
+22:["$","b",null,{"children":"户型图分宫"}]
+23:["$","b",null,{"children":"以宅心立极"}]
+24:["$","br",null,{}]
+25:["$","$L3d",null,{"href":"/bazhai/","style":{"color":"var(--gold, #b8922a)"},"children":"八宅"}]
+26:["$","$L3d",null,{"href":"/zibai/","style":{"color":"var(--gold, #b8922a)"},"children":"紫白飞星"}]
+27:["$","script","script-0",{"src":"/_next/static/chunks/2cw84k23m-kj-.js","async":true}]
+28:["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}]
+29:["$","script","script-2",{"src":"/_next/static/chunks/1i36lfs3n8bxl.js","async":true}]
+2a:["$","$L3e",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@3f"}]}]
+31:["$","meta","8",{"property":"og:site_name","content":"紫微研究"}]
+32:["$","meta","9",{"property":"og:locale","content":"zh_CN"}]
+33:["$","meta","10",{"property":"og:type","content":"website"}]
+34:["$","meta","11",{"name":"twitter:card","content":"summary"}]
+35:["$","meta","12",{"name":"twitter:title","content":"紫微命盘 · 倪海厦正宗紫微斗数"}]
+36:["$","meta","13",{"name":"twitter:description","content":"基于倪海厦正宗紫微斗数体系，AI深度解读您的命盘格局、大限流年、感情事业财富健康全方位解析"}]
+37:["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}]
+38:["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}]
+39:["$","$L40","16",{}]
 9:300
-3c:null
-39:true
+3f:null
+3c:true
 9:C
-38:0
+3b:0
 b:"$undefined"
 8:"$undefined"
-37:"$undefined"
-28:"$undefined"
+3a:"$undefined"
+2b:"$undefined"
