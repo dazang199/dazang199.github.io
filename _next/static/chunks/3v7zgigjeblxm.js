@@ -4,35 +4,35 @@
 <style>
 @page{size:A4;margin:12mm 11mm}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Songti SC","SimSun","Noto Serif SC",serif;color:#1d1d1f;background:#fff;font-size:10.6pt;line-height:1.68}
-h1{margin:0 0 2.4mm;font-size:16pt;letter-spacing:.04em}
-.sub{font-size:9.8pt;color:#555;margin-bottom:4mm;line-height:1.7}
+body{margin:0;font-family:"Songti SC","SimSun","Noto Serif SC",serif;color:#1d1d1f;background:#fff;font-size:10pt;line-height:1.55}
+h1{margin:0 0 2mm;font-size:15.5pt;letter-spacing:.04em}
+.sub{font-size:9.4pt;color:#555;margin-bottom:3mm;line-height:1.6}
 .sub b{color:#7d5f12}
 table{border-collapse:collapse;width:100%}
 .cmp{font-size:9.4pt;margin-bottom:2mm}
-.cmp th{background:#f4f2ec;padding:1.6mm .8mm;border:.4pt solid #bbb;font-weight:600;font-size:9pt}
-.cmp td{border:.4pt solid #ccc;padding:1.8mm .8mm;text-align:center;vertical-align:middle}
+.cmp th{background:#f4f2ec;padding:1.2mm .8mm;border:.4pt solid #bbb;font-weight:600;font-size:8.8pt}
+.cmp td{border:.4pt solid #ccc;padding:1.2mm .8mm;text-align:center;vertical-align:middle}
 .cmp td.nm{font-weight:600;white-space:nowrap}
 .cmp td.gz{color:#8a6d1f;font-weight:600;letter-spacing:.04em}
 .cmp td.lk{color:#7d5f12}
 .cmp td.av{color:#a8645a}
 .cmp td.sm{color:#555;font-size:8.8pt}
 .tip{color:#8a8a8a;font-size:7.4pt}
-.sec{font-size:9pt;letter-spacing:.18em;color:#8a6d1f;border-bottom:.4pt solid #d8cba4;padding-bottom:.8mm;margin:6.6mm 0 2.8mm}
-.cr{border-left:2pt solid #d8cba4;padding:0 0 .6mm 3mm;margin-bottom:2.6mm}
+.sec{font-size:8.6pt;letter-spacing:.18em;color:#8a6d1f;border-bottom:.4pt solid #d8cba4;padding-bottom:.6mm;margin:4.2mm 0 2.2mm}
+.cr{border-left:2pt solid #d8cba4;padding:0 0 .5mm 3mm;margin-bottom:2mm}
 .cr b{color:#1d1d1f}
 .cr b.vd{color:#7d5f12}
 .cr .sc{color:#777;font-size:8.4pt}
-.cr .tx{font-size:9.8pt;color:#333;margin-top:1mm}
+.cr .tx{font-size:9.4pt;color:#333;margin-top:.8mm}
 .cr .tx2{font-size:8.4pt;color:#777;margin-top:.8mm}
-.blk{font-size:9.8pt;color:#333;line-height:1.82;margin-bottom:2.8mm}
+.blk{font-size:9.4pt;color:#333;line-height:1.6;margin-bottom:2mm}
 .blk b{color:#7d5f12;letter-spacing:normal}
-.hm{font-size:9.6pt;color:#333;line-height:1.78;margin-bottom:1.8mm}
+.hm{font-size:9.2pt;color:#333;line-height:1.58;margin-bottom:1.4mm}
 .hm b{color:#7d5f12}
-.sum{margin-top:2.4mm;padding:3mm 3.4mm;background:#faf8f3;border:.4pt solid #e2d8bf;border-radius:1.6mm;font-size:10pt;line-height:1.75}
+.sum{margin-top:2mm;padding:2.4mm 3mm;background:#faf8f3;border:.4pt solid #e2d8bf;border-radius:1.6mm;font-size:9.6pt;line-height:1.6}
 .foot{margin-top:3mm;border-top:.4pt dashed #c9c4b4;padding-top:1.8mm;font-size:7.6pt;color:#666;line-height:1.6}
-.nt{color:#666;font-size:8.2pt;line-height:1.68}
-.sign{display:flex;align-items:flex-end;gap:2mm;margin-top:7mm;font-size:8.8pt;color:#555}
+.nt{color:#666;font-size:8pt;line-height:1.55}
+.sign{display:flex;align-items:flex-end;gap:2mm;margin-top:5mm;font-size:8.8pt;color:#555}
 .sign span{white-space:nowrap}
 .sign i{flex:1;border-bottom:.4pt solid #999;height:4mm;min-width:20mm}
 .pdf{position:fixed;left:0;right:0;bottom:0;background:#2a2723;color:#f2efe6;font-size:9.6pt;line-height:1.5;padding:5pt 10pt;text-align:center}
