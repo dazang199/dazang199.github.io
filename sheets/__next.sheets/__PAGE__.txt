@@ -12,7 +12,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Ld","p":"$@e","v":null,"s":"$8
 13:I[47257,["$2"],"ClientPageRoot"]
 14:"/_next/static/chunks/2r7gxm5lf8x15.js"
 15:"/_next/static/chunks/1d98hzrq_uhey.js"
-16:"/_next/static/chunks/3znubq7lhmdwq.js"
+16:"/_next/static/chunks/0l-uvny2hw3k7.js"
 17:I[32697,["$2","$14","$15","$16"],"default"]
 1a:I[97367,["$2"],"OutletBoundary"]
 1b:"$Sreact.suspense"
@@ -22,7 +22,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Ld","p":"$@e","v":null,"s":"$8
 20:I[97367,["$2"],"$1f"]
 21:I[27201,["$2"],"IconMark"]
 a:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}]
-d:["$","$1","c",{"children":[["$","$L13",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2r7gxm5lf8x15.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3znubq7lhmdwq.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
+d:["$","$1","c",{"children":[["$","$L13",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2r7gxm5lf8x15.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0l-uvny2hw3k7.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
 f:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"单据中心 · 十张 A4 择日单｜开工、工期、适老、窗口、客户、八字、逐月、合婚、八宅、动土"}],["$","meta","1",{"name":"description","content":"把全站十张 A4 纸收在一页：装修择日单（六节点）、工期择日表（八工序）、适老工序表、开工窗口单、客户开工单可在本页直接出单；八字命盘单、流年逐月单、合婚互校单、八宅两人合参单、动土作业单链到对应模块出。每张一页，写明需要哪些日期与生肖，并解释「首吉日／最齐／首选日／建议开工」四个口径的区别。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 倪海厦, 紫微斗数全集, 紫微斗数全书, 骨髓赋, 命盘, 命理, 14主星, 12宫位"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"紫微命盘 · 倪海厦正宗紫微斗数"}],["$","meta","6",{"property":"og:description","content":"基于倪海厦正宗紫微斗数体系，AI深度解读您的命盘格局、大限流年、感情事业财富健康全方位解析"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],["$","meta","8",{"property":"og:site_name","content":"紫微研究"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"紫微命盘 · 倪海厦正宗紫微斗数"}],["$","meta","13",{"name":"twitter:description","content":"基于倪海厦正宗紫微斗数体系，AI深度解读您的命盘格局、大限流年、感情事业财富健康全方位解析"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L21","16",{}]]}]}],null]}],null]}]
 8:300
 18:{}
