@@ -12,7 +12,7 @@ c:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Ld","p":false,"v":null}}]]
 11:I[47257,["$2"],"ClientPageRoot"]
 12:"/_next/static/chunks/3ft1-w54a6yzf.js"
 13:"/_next/static/chunks/29khzgfawsoyl.js"
-14:"/_next/static/chunks/108m2wk6t695c.js"
+14:"/_next/static/chunks/0x96jjn8h6w6l.js"
 15:I[31713,["$2","$12","$13","$14"],"default"]
 18:I[97367,["$2"],"OutletBoundary"]
 19:"$Sreact.suspense"
@@ -24,7 +24,7 @@ c:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Ld","p":false,"v":null}}]]
 9:["$","a","/xiang",{"href":"/xiang","className":"card","style":{"display":"block","padding":"13px 15px","textDecoration":"none","border":"1px solid var(--bdr)","borderRadius":"var(--r-sm)","background":"var(--bg-1)"},"children":[["$","div",null,{"style":{"fontSize":14.5,"fontWeight":600,"color":"var(--tx-0)","letterSpacing":0.4},"children":"麻衣神相"}],["$","div",null,{"style":{"marginTop":4,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.7},"children":"相术原文与判读"}]]}]
 a:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"block","padding":"13px 15px","textDecoration":"none","border":"1px solid var(--bdr)","borderRadius":"var(--r-sm)","background":"var(--bg-1)"},"children":[["$","div",null,{"style":{"fontSize":14.5,"fontWeight":600,"color":"var(--tx-0)","letterSpacing":0.4},"children":"术数总览"}],["$","div",null,{"style":{"marginTop":4,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.7},"children":"按要问的事找对应的方法"}]]}]
 b:["$","p",null,{"style":{"marginTop":22,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.9},"children":"如果是从本站某处点进来的，说明那个链接该修了——告我一声具体页面，我改掉。"}]
-d:["$","$1","c",{"children":[["$","$L11",null,{"Component":"$15","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@16","$@17"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/3ft1-w54a6yzf.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/29khzgfawsoyl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/108m2wk6t695c.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}]
+d:["$","$1","c",{"children":[["$","$L11",null,{"Component":"$15","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@16","$@17"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/3ft1-w54a6yzf.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/29khzgfawsoyl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0x96jjn8h6w6l.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}]
 e:["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}]
 10:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3z13kn40vkt40.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 16:{}

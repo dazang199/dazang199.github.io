@@ -13,7 +13,7 @@ c:[["children",{"s":"qimen","h":512,"d":{"r":"$Ld","p":false,"v":null},"c":"$Qe"
 13:I[47257,["$2"],"ClientPageRoot"]
 14:"/_next/static/chunks/1t_f26a6-2ot4.js"
 15:"/_next/static/chunks/1d98hzrq_uhey.js"
-16:"/_next/static/chunks/27f8g3re2u0zj.js"
+16:"/_next/static/chunks/2rkqw8e436828.js"
 17:I[3481,["$2","$14","$15","$16"],"default"]
 1a:I[97367,["$2"],"OutletBoundary"]
 1b:"$Sreact.suspense"
@@ -26,7 +26,7 @@ c:[["children",{"s":"qimen","h":512,"d":{"r":"$Ld","p":false,"v":null},"c":"$Qe"
 a:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"block","padding":"13px 15px","textDecoration":"none","border":"1px solid var(--bdr)","borderRadius":"var(--r-sm)","background":"var(--bg-1)"},"children":[["$","div",null,{"style":{"fontSize":14.5,"fontWeight":600,"color":"var(--tx-0)","letterSpacing":0.4},"children":"术数总览"}],["$","div",null,{"style":{"marginTop":4,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.7},"children":"按要问的事找对应的方法"}]]}]
 b:["$","p",null,{"style":{"marginTop":22,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.9},"children":"如果是从本站某处点进来的，说明那个链接该修了——告我一声具体页面，我改掉。"}]
 d:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-f:["$","$1","c",{"children":[["$","$L13",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/27f8g3re2u0zj.js","async":true,"nonce":"$undefined"}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
+f:["$","$1","c",{"children":[["$","$L13",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/2rkqw8e436828.js","async":true,"nonce":"$undefined"}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
 10:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],null]}]
 12:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3z13kn40vkt40.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 18:{}
