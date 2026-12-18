@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/001zq3ch8wxie.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/_next/static/chunks/3iessvabx8e78.js"
+d:I[6433,["$3","$c"],"ModuleNav"]
+e:I[74659,["$3","$c"],"default"]
+f:I[97367,["$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$Ld",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"ACUPOINT · 经络穴位"}],["$","h1",null,{"className":"page-h1","children":"经络穴位保健"}],["$","p",null,{"className":"page-lede","children":["首批收录 ",10," 个常用保健穴位的简易定位与保健方法；仅供日常养生参考，不替代针刺与医师辨证配穴。"]}],["$","div",null,{"style":{"marginTop":16},"children":["$","$Le",null,{"entries":[{"id":"acp-01","name":"足三里","pinyin":"zú sān lǐ","meridian":"足阳明胃经","location":"外膝眼下三寸，胫骨前嵴外一横指处。","indication":"健脾和胃、扶正培元，常用于脾胃虚弱、乏力、腹胀等保健方向。","method":"拇指按揉酸胀为度，或艾灸保健；日常可双侧交替按揉。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-02","name":"合谷","pinyin":"hé gǔ","meridian":"手阳明大肠经","location":"手背第一、二掌骨间，第二掌骨桡侧中点处。","indication":"疏风解表、通络止痛，常用于头面不适、外感等保健方向。","method":"对侧拇指按揉，酸胀为度。","caution":"孕妇忌按揉强刺激，以免动胎；体质虚弱者刺激宜轻。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-03","name":"内关","pinyin":"nèi guān","meridian":"手厥阴心包经","location":"腕横纹上二寸，掌长肌腱与桡侧腕屈肌腱之间。","indication":"宁心安神、和胃止呕，常用于心悸、胸闷、恶心等保健方向。","method":"拇指按揉，酸胀为度，可两侧交替。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-04","name":"三阴交","pinyin":"sān yīn jiāo","meridian":"足太阴脾经","location":"内踝尖上三寸，胫骨内侧缘后方。","indication":"健脾益血、调肝补肾，常用于下肢与妇科方向保健参考。","method":"拇指轻柔按揉；艾灸须辨证后使用。","caution":"孕妇忌强刺激；孕期相关调理须医师指导。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-05","name":"涌泉","pinyin":"yǒng quán","meridian":"足少阴肾经","location":"足底屈趾时足前部凹陷处，约第二、三跖趾缝与足跟连线前三分之一。","indication":"滋阴益肾、宁神，常用于足部保健与睡眠方向参考。","method":"拇指按揉或掌心搓擦足底至温热；睡前足浴后按揉为宜。","caution":"孕期及有出血倾向者刺激宜轻，相关调理先咨询医师。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-06","name":"大椎","pinyin":"dà zhuī","meridian":"督脉","location":"后正线上，第七颈椎棘突下凹陷处。","indication":"解表通阳、清热，常用于外感、肩颈不适等保健方向。","method":"按揉或艾灸须辨证；局部皮肤破损、发热明显者不宜自行灸法。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-07","name":"关元","pinyin":"guān yuán","meridian":"任脉","location":"前正中线上，脐中下三寸。","indication":"培补元气、温肾固本，常用于虚寒体质保健方向参考。","method":"掌心温灸或轻柔按揉；实热、阴虚火旺者不宜自行艾灸。","caution":"孕妇腹部穴位须医师指导，勿自行强刺激。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-08","name":"气海","pinyin":"qì hǎi","meridian":"任脉","location":"前正中线上，脐中下一寸半。","indication":"补气扶正，常用于气虚、乏力等保健方向参考。","method":"掌心摩揉或艾灸，须结合体质；实热证不宜。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-09","name":"太冲","pinyin":"tài chōng","meridian":"足厥阴肝经","location":"足背第一、二跖骨结合部前方凹陷处。","indication":"疏肝解郁、平肝潜阳，常用于情绪不畅、胁胀等保健方向。","method":"拇指按揉，酸胀为度，两侧交替。","source":"《针灸甲乙经》《针灸大成》"},{"id":"acp-10","name":"风池","pinyin":"fēng chí","meridian":"足少阳胆经","location":"项后枕骨下，胸锁乳突肌与斜方肌上端之间凹陷处。","indication":"疏风解表、清头明目，常用于头项不适、外感风邪保健方向。","method":"双手拇指按揉酸胀为度；勿向眼眶方向强力按压。","source":"《针灸甲乙经》《针灸大成》"}]}]}],["$","div",null,{"style":{"marginTop":26,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"穴位依《针灸甲乙经》《针灸大成》整理；针刺、拔罐等须由专业人员操作，孕妇及特殊人群请先咨询医师。"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3iessvabx8e78.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":"acupoint","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"tcm","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"经络穴位 · 人纪医馆"}],["$","meta","1",{"name":"description","content":"常见保健穴位简易定位、主治方向与按揉艾灸保健方法；针刺须专业人员操作，孕妇禁忌穴已标注。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"天纪术数 · 人纪中医"}],["$","meta","6",{"property":"og:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],["$","meta","8",{"property":"og:site_name","content":"天纪人纪"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"天纪术数 · 人纪中医"}],["$","meta","13",{"name":"twitter:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","16",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"R1ckg92Xa4ZmkDDd91dyx"}
+11:null
+1a:true
+8:300
+8:C
+19:0
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+12:"$undefined"
