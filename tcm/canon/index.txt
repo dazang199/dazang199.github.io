@@ -32,7 +32,7 @@ e:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children
 16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0naqq4v4pq5ix.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 24:I[97367,["$2"],"OutletBoundary"]
 f:C
-1a:["$","div",null,{"style":{"marginTop":26,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"条文依公版经典整理；二期将补全注释、温病与妇科儿科条目。内容仅供学习参考，具体辨证用药以执业医师面诊为准。"}]
+1a:["$","div",null,{"style":{"marginTop":26,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"条文依公版经典整理，原文照录并附白话注与出处；内容仅供学习参考，具体辨证用药以执业医师面诊为准。"}]
 1b:["$","script","script-0",{"src":"/_next/static/chunks/0d1i25dv7zgs_.js","async":true,"nonce":"$undefined"}]
 1c:["$","$L24",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
 1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
