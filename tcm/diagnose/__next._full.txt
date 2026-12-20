@@ -15,7 +15,7 @@ d:[["children",{"s":"tcm","h":512,"d":{"r":"$Le","p":false,"v":"$f"},"c":"$Q10"}
 17:"/_next/static/chunks/1t_f26a6-2ot4.js"
 18:"/_next/static/chunks/0qo44j7t1u7x5.js"
 19:"/_next/static/chunks/43y6ehs_yoi7o.js"
-1a:"/_next/static/chunks/0jmakqhj2l-j5.js"
+1a:"/_next/static/chunks/10jeu7796g1q7.js"
 1b:I[6433,["$2","$17","$18","$19","$1a"],"ModuleNav"]
 1c:I[24829,["$2","$17","$18","$19","$1a"],"default"]
 1d:I[97367,["$2"],"OutletBoundary"]
@@ -31,7 +31,7 @@ b:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"bl
 c:["$","p",null,{"style":{"marginTop":22,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.9},"children":"如果是从本站某处点进来的，说明那个链接该修了——告我一声具体页面，我改掉。"}]
 e:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 11:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-13:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L1b",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"DIAGNOSE · 辨证问诊"}],["$","h1",null,{"className":"page-h1","children":"在线辨证参考"}],["$","p",null,{"className":"page-lede","children":"先填写主要情况，再由对话逐步追问梳理；结论只作方向参考，参考方须经执业医师复核。"}],["$","$L1c",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0qo44j7t1u7x5.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/43y6ehs_yoi7o.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0jmakqhj2l-j5.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+13:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L1b",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"DIAGNOSE · 辨证问诊"}],["$","h1",null,{"className":"page-h1","children":"在线辨证参考"}],["$","p",null,{"className":"page-lede","children":"先填写主要情况，再由对话逐步追问梳理；结论只作方向参考，参考方须经执业医师复核。"}],["$","$L1c",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0qo44j7t1u7x5.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/43y6ehs_yoi7o.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/10jeu7796g1q7.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
 14:["$","$1","h",{"children":[null,["$","$L21",null,{"children":"$L22"}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L25"}]}],null]}],null]}]
 16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0naqq4v4pq5ix.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 f:C
