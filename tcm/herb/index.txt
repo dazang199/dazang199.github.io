@@ -15,7 +15,7 @@ f:[["children",{"s":"tcm","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12
 19:I[35779,["$2"],"HomeReturn"]
 1a:I[71691,["$2"],"BackToTop"]
 1b:"/_next/static/chunks/3plo-mbhq8yr-.js"
-1c:"/_next/static/chunks/2v_bhe3h4itby.js"
+1c:"/_next/static/chunks/0_k6txtzctzs9.js"
 1d:I[6433,["$2","$1b","$1c"],"ModuleNav"]
 1e:I[22830,["$2","$1b","$1c"],"default"]
 23:"ViewportBoundary"
@@ -40,7 +40,7 @@ e:["$","$L1a",null,{}]
 11:C
 1f:["$","div",null,{"style":{"marginTop":26,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"本草依《神农本草经》《本草纲目》与规划教材整理；有毒、峻烈药（如附子、半夏、麻黄）须医师处方，严禁自行使用。"}]
 20:["$","script","script-0",{"src":"/_next/static/chunks/3plo-mbhq8yr-.js","async":true,"nonce":"$undefined"}]
-21:["$","script","script-1",{"src":"/_next/static/chunks/2v_bhe3h4itby.js","async":true,"nonce":"$undefined"}]
+21:["$","script","script-1",{"src":"/_next/static/chunks/0_k6txtzctzs9.js","async":true,"nonce":"$undefined"}]
 22:["$","$L2a",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
 25:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 29:[["$","title","0",{"children":"本草药性库 · 人纪医馆"}],["$","meta","1",{"name":"description","content":"常用中药性味归经、功效主治、教材成人参考用量与禁忌；用量仅供学习对照，不是处方，须结合体质由执业医师核定。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"天纪术数 · 人纪中医"}],["$","meta","6",{"property":"og:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],["$","meta","8",{"property":"og:site_name","content":"天纪人纪"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"天纪术数 · 人纪中医"}],["$","meta","13",{"name":"twitter:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L2c","16",{}]]

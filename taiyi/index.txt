@@ -15,7 +15,7 @@ e:[["children",{"s":"taiyi","h":512,"d":{"r":"$Lf","p":false,"v":null},"c":"$Q10
 17:I[47257,["$2"],"ClientPageRoot"]
 18:"/_next/static/chunks/1t_f26a6-2ot4.js"
 19:"/_next/static/chunks/1d98hzrq_uhey.js"
-1a:"/_next/static/chunks/36c7_wmu8ixlb.js"
+1a:"/_next/static/chunks/1rqsf9zwrykkg.js"
 1b:I[54416,["$2","$18","$19","$1a"],"default"]
 1e:I[97367,["$2"],"OutletBoundary"]
 1f:"$Sreact.suspense"
@@ -30,7 +30,7 @@ b:["$","p",null,{"style":{"marginTop":22,"fontSize":11.5,"color":"var(--tx-3)","
 c:["$","$L15",null,{}]
 d:["$","$L16",null,{}]
 f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-11:["$","$1","c",{"children":[["$","$L17",null,{"Component":"$1b","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@1c","$@1d"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/36c7_wmu8ixlb.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]]}]
+11:["$","$1","c",{"children":[["$","$L17",null,{"Component":"$1b","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@1c","$@1d"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1rqsf9zwrykkg.js","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]]}]
 12:["$","$1","h",{"children":[null,["$","$L22",null,{"children":"$L23"}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":"$L26"}]}],null]}],null]}]
 14:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3pz1hpia2ola2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 1c:{}
