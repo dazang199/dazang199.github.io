@@ -1,8 +1,8 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0hswxoay6xulb.js"
+3:"/_next/static/chunks/3_36uy9cyazz6.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
-a:"/_next/static/chunks/3ukayft3f1zho.js"
+a:"/_next/static/chunks/07eqctoed1mww.js"
 b:I[6433,["$3","$a"],"ModuleNav"]
 c:I[39702,["$3","$a"],"ShushuList"]
 13:"ViewportBoundary"
@@ -23,7 +23,7 @@ c:I[39702,["$3","$a"],"ShushuList"]
 d:["$","$L1c",null,{}]
 e:["$","$L1d",null,{}]
 f:["$","div",null,{"style":{"marginTop":30,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"全部排盘在本机浏览器与本站服务端完成，不上传生辰数据、不需要 Key；卦例只存本机 localStorage，可随时导出或清除。各页均标明所用口径与流派差异，缺项如实标注，不做推测性补写。"}]
-10:["$","script","script-0",{"src":"/_next/static/chunks/3ukayft3f1zho.js","async":true}]
+10:["$","script","script-0",{"src":"/_next/static/chunks/07eqctoed1mww.js","async":true}]
 11:["$","$L1e",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
 1b:true
 8:300
