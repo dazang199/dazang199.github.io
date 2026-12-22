@@ -1,10 +1,10 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/001zq3ch8wxie.js"
+3:"/_next/static/chunks/1uuoovw5lop4-.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 c:"/_next/static/chunks/0rbahbidxcbg7.js"
 d:"/_next/static/chunks/2_j3ah1tswe0d.js"
-e:"/_next/static/chunks/0qo44j7t1u7x5.js"
+e:"/_next/static/chunks/2visbjmvn8yz4.js"
 f:I[6433,["$3","$c","$d","$e"],"ModuleNav"]
 19:"ViewportBoundary"
 1a:I[97367,["$3"],"$19"]
@@ -27,7 +27,7 @@ b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 13:["$","div",null,{"style":{"marginTop":26,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"条文依公版经典整理，原文照录并附白话注与出处；内容仅供学习参考，具体辨证用药以执业医师面诊为准。"}]
 14:["$","script","script-0",{"src":"/_next/static/chunks/0rbahbidxcbg7.js","async":true}]
 15:["$","script","script-1",{"src":"/_next/static/chunks/2_j3ah1tswe0d.js","async":true}]
-16:["$","script","script-2",{"src":"/_next/static/chunks/0qo44j7t1u7x5.js","async":true}]
+16:["$","script","script-2",{"src":"/_next/static/chunks/2visbjmvn8yz4.js","async":true}]
 17:["$","$L23",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
 21:true
 8:300

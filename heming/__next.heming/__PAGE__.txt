@@ -1,13 +1,13 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/001zq3ch8wxie.js"
+3:"/_next/static/chunks/1uuoovw5lop4-.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 a:I[47257,["$3"],"ClientPageRoot"]
 b:"/_next/static/chunks/1t_f26a6-2ot4.js"
-c:"/_next/static/chunks/2rumrhhoupz64.js"
-d:"/_next/static/chunks/1d98hzrq_uhey.js"
-e:"/_next/static/chunks/2ph3mium7vq-w.js"
-f:"/_next/static/chunks/29khzgfawsoyl.js"
+c:"/_next/static/chunks/2i6_mxlfk3c-k.js"
+d:"/_next/static/chunks/2ph3mium7vq-w.js"
+e:"/_next/static/chunks/1d98hzrq_uhey.js"
+f:"/_next/static/chunks/0a4cg6sb3tf02.js"
 10:I[69124,["$3","$b","$c","$d","$e","$f"],"default"]
 13:I[97367,["$3"],"OutletBoundary"]
 14:"$Sreact.suspense"
@@ -19,7 +19,7 @@ f:"/_next/static/chunks/29khzgfawsoyl.js"
 7:X
 7:C
 8:X
-9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$La",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@11","$@12"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2rumrhhoupz64.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/2ph3mium7vq-w.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/29khzgfawsoyl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$La",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@11","$@12"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2i6_mxlfk3c-k.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2ph3mium7vq-w.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/0a4cg6sb3tf02.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
 1:[["children",{"s":"heming","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
 0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"天纪术数 · 人纪中医｜命理占卜与中医辨证参考"}],["$","meta","1",{"name":"description","content":"天纪术数馆：八字、紫微、六爻、奇门、六壬、面相、择日等传统术数排盘；人纪医馆：在线辨证参考、典籍条文、本草药性与方剂库。仅供学习与健康参考，不构成诊疗建议。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"天纪术数 · 人纪中医"}],["$","meta","6",{"property":"og:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],["$","meta","8",{"property":"og:site_name","content":"天纪人纪"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"天纪术数 · 人纪中医"}],["$","meta","13",{"name":"twitter:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","16",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$8"}},"a":"$@1d","u":"$@1e","b":"R1ckg92Xa4ZmkDDd91dyx"}
 11:{}
