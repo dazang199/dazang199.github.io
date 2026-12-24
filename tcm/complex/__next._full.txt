@@ -15,7 +15,7 @@ f:[["children",{"s":"tcm","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12
 19:I[35779,["$2"],"HomeReturn"]
 1a:I[71691,["$2"],"BackToTop"]
 1b:"/_next/static/chunks/1t_f26a6-2ot4.js"
-1c:"/_next/static/chunks/1uzfxa2liva2s.js"
+1c:"/_next/static/chunks/1_lmk_vessb5_.js"
 1d:"/_next/static/chunks/2kk_ghk4phsg8.js"
 1e:"/_next/static/chunks/2rxomkeo67s7y.js"
 1f:I[6433,["$2","$1b","$1c","$1d","$1e"],"ModuleNav"]
@@ -35,7 +35,7 @@ d:["$","$L19",null,{}]
 e:["$","$L1a",null,{}]
 10:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 13:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-15:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L1f",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"COMPLEX · 疑难杂症"}],["$","h1",null,{"className":"page-h1","children":"疑难杂症方向对照"}],["$","p",null,{"className":"page-lede","children":"从生活里反复出现的问题出发，对照可能涉及的证型、治法方向、参考方、典籍依据与常用药；点链接直达对应库条目。 仅供学习参考，不替代医师面诊。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L20",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1uzfxa2liva2s.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/2kk_ghk4phsg8.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/2rxomkeo67s7y.js","async":true,"nonce":"$undefined"}]],["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]]}]
+15:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L1f",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"COMPLEX · 疑难杂症"}],["$","h1",null,{"className":"page-h1","children":"疑难杂症方向对照"}],["$","p",null,{"className":"page-lede","children":"从生活里反复出现的问题出发，对照可能涉及的证型、治法方向、参考方、典籍依据与常用药；点链接直达对应库条目。 仅供学习参考，不替代医师面诊。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L20",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1_lmk_vessb5_.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/2kk_ghk4phsg8.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/2rxomkeo67s7y.js","async":true,"nonce":"$undefined"}]],["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]]}]
 16:["$","$1","h",{"children":[null,["$","$L25",null,{"children":"$L26"}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":"$L29"}]}],null]}],null]}]
 18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3jcfo8_s641fu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 11:C
