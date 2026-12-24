@@ -3,7 +3,7 @@
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 c:"/_next/static/chunks/3plo-mbhq8yr-.js"
-d:"/_next/static/chunks/44192ga82hlg9.js"
+d:"/_next/static/chunks/1uzfxa2liva2s.js"
 e:I[6433,["$3","$c","$d"],"ModuleNav"]
 f:I[22830,["$3","$c","$d"],"default"]
 15:"ViewportBoundary"
@@ -22,7 +22,7 @@ b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 1e:I[97367,["$3"],"OutletBoundary"]
 10:["$","div",null,{"style":{"marginTop":26,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"本草依《神农本草经》《本草纲目》与规划教材整理；有毒、峻烈药（如附子、半夏、麻黄）须医师处方，严禁自行使用。"}]
 11:["$","script","script-0",{"src":"/_next/static/chunks/3plo-mbhq8yr-.js","async":true}]
-12:["$","script","script-1",{"src":"/_next/static/chunks/44192ga82hlg9.js","async":true}]
+12:["$","script","script-1",{"src":"/_next/static/chunks/1uzfxa2liva2s.js","async":true}]
 13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
 1d:true
 8:300
