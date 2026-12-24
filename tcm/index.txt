@@ -15,7 +15,7 @@ e:[["children",{"s":"tcm","h":512,"d":{"r":"$Lf","p":false,"v":"$10"},"c":"$Q11"
 17:I[71691,["$2"],"BackToTop"]
 18:"/_next/static/chunks/1t_f26a6-2ot4.js"
 19:"/_next/static/chunks/1a76ghg9zb-ge.js"
-1a:"/_next/static/chunks/30dtyw55qt89k.js"
+1a:"/_next/static/chunks/2wcmpr8g89_ym.js"
 1b:I[6433,["$2","$18","$19","$1a"],"ModuleNav"]
 29:"ViewportBoundary"
 2a:I[97367,["$2"],"$29"]
@@ -47,7 +47,7 @@ f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children
 24:["$","div",null,{"style":{"marginTop":30,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"本馆内容依公版经典与规划教材整理，条文与方药标注出处；缺项如实标注，不做推测性补写。 辨证参考不构成医疗诊断，具体诊疗请前往正规医疗机构由执业医师面诊。"}]
 25:["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}]
 26:["$","script","script-1",{"src":"/_next/static/chunks/1a76ghg9zb-ge.js","async":true,"nonce":"$undefined"}]
-27:["$","script","script-2",{"src":"/_next/static/chunks/30dtyw55qt89k.js","async":true,"nonce":"$undefined"}]
+27:["$","script","script-2",{"src":"/_next/static/chunks/2wcmpr8g89_ym.js","async":true,"nonce":"$undefined"}]
 28:["$","$L40",null,{"children":["$","$2e",null,{"name":"Next.MetadataOutlet","children":"$@41"}]}]
 32:["$","span",null,{"style":{"display":"block","marginTop":4,"fontSize":11.2,"color":"var(--tx-3)","lineHeight":1.75},"children":"主诉 + 十问分步采集，对话追问；按辨证框架梳理病机，参考方标注出处与煎服法，急症先拦截就医。"}]
 33:["$","span",null,{"style":{"display":"block","marginTop":5,"fontSize":10,"color":"var(--ac-dim)","lineHeight":1.6},"children":["依据：","《伤寒论》六经辨证 · 《中医诊断学》八纲/脏腑辨证"]}]
