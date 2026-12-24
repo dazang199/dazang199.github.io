@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0wf9j0l5a_gdd.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/_next/static/chunks/1gogtbupuxfau.js"
+d:I[6433,["$3","$c"],"ModuleNav"]
+e:I[6700,["$3","$c"],"default"]
+f:I[97367,["$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$Ld",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"LAB · 化验单"}],["$","h1",null,{"className":"page-h1","children":"化验单白话解读"}],["$","p",null,{"className":"page-lede","children":"报告单上带 ↑↓ 的那几行，在这里查它到底什么意思：参考区间、偏高偏低的常见原因、大概该挂哪个科。 各医院参考范围不同，以你手上那张单子为准；本页不看病、不下诊断结论。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$Le",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1gogtbupuxfau.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":"lab","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"tcm","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"化验单白话解读 · 血常规 肝功能 肾功能 血脂 血糖 尿常规 甲状腺｜人纪医馆"}],["$","meta","1",{"name":"description","content":"常见体检化验指标白话解释：白细胞、血红蛋白、转氨酶、胆红素、白蛋白、肌酐、尿酸、血脂四项、空腹血糖、糖化血红蛋白、尿蛋白、TSH、CRP 等，逐项给参考区间、偏高偏低常见原因、建议就诊科别。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"天纪术数 · 人纪中医"}],["$","meta","6",{"property":"og:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],["$","meta","8",{"property":"og:site_name","content":"天纪人纪"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"天纪术数 · 人纪中医"}],["$","meta","13",{"name":"twitter:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","16",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$8"}},"a":"$@19","u":"$@1a","b":"R1ckg92Xa4ZmkDDd91dyx"}
+11:null
+1a:true
+8:300
+8:C
+19:0
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+12:"$undefined"
