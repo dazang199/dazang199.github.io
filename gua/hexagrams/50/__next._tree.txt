@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/3pz1hpia2ola2.css","style"]
+:HL["/_next/static/chunks/3jcfo8_s641fu.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"no","t":"d","k":"50","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"hexagrams","h":131168,"c":"$Q3"}]]
