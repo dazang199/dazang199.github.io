@@ -15,7 +15,7 @@ f:[["children",{"s":"tcm","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12
 19:I[35779,["$2"],"HomeReturn"]
 1a:I[71691,["$2"],"BackToTop"]
 1b:"/_next/static/chunks/1t_f26a6-2ot4.js"
-1c:"/_next/static/chunks/19y53fh2tae7d.js"
+1c:"/_next/static/chunks/09shzcv98gb82.js"
 1d:"/_next/static/chunks/27wizxhant2mz.js"
 1e:I[6433,["$2","$1b","$1c","$1d"],"ModuleNav"]
 1f:I[47962,["$2","$1b","$1c","$1d"],"default"]
@@ -41,7 +41,7 @@ e:["$","$L1a",null,{}]
 11:C
 20:["$","div",null,{"style":{"marginTop":26,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"方剂依《伤寒论》《金匮要略》《太平惠民和剂局方》《医方集解》《汤头歌诀》整理；含附子、半夏等有毒峻烈药的方剂，必须由执业医师处方，严禁自行抓药。"}]
 21:["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}]
-22:["$","script","script-1",{"src":"/_next/static/chunks/19y53fh2tae7d.js","async":true,"nonce":"$undefined"}]
+22:["$","script","script-1",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}]
 23:["$","script","script-2",{"src":"/_next/static/chunks/27wizxhant2mz.js","async":true,"nonce":"$undefined"}]
 24:["$","$L2c",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
 27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]

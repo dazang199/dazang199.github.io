@@ -15,18 +15,19 @@ f:[["children",{"s":"tcm","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12
 19:I[35779,["$2"],"HomeReturn"]
 1a:I[71691,["$2"],"BackToTop"]
 1b:"/_next/static/chunks/1t_f26a6-2ot4.js"
-1c:"/_next/static/chunks/2wcmpr8g89_ym.js"
-1d:"/_next/static/chunks/0qtl3jru-hsmq.js"
-1e:"/_next/static/chunks/16hid-h-sf0_s.js"
-1f:"/_next/static/chunks/19y53fh2tae7d.js"
-20:I[6433,["$2","$1b","$1c","$1d","$1e","$1f"],"ModuleNav"]
-21:I[24829,["$2","$1b","$1c","$1d","$1e","$1f"],"default"]
-22:I[97367,["$2"],"OutletBoundary"]
-23:"$Sreact.suspense"
-25:"ViewportBoundary"
-26:I[97367,["$2"],"$25"]
-28:"MetadataBoundary"
-29:I[97367,["$2"],"$28"]
+1c:"/_next/static/chunks/0qtl3jru-hsmq.js"
+1d:"/_next/static/chunks/2wcmpr8g89_ym.js"
+1e:"/_next/static/chunks/09shzcv98gb82.js"
+1f:"/_next/static/chunks/3cle-r3cw9ib_.js"
+20:"/_next/static/chunks/2vu87x08j8bfu.js"
+21:I[6433,["$2","$1b","$1c","$1d","$1e","$1f","$20"],"ModuleNav"]
+22:I[24829,["$2","$1b","$1c","$1d","$1e","$1f","$20"],"default"]
+23:I[97367,["$2"],"OutletBoundary"]
+24:"$Sreact.suspense"
+26:"ViewportBoundary"
+27:I[97367,["$2"],"$26"]
+29:"MetadataBoundary"
+2a:I[97367,["$2"],"$29"]
 8:["$","div",null,{"style":{"marginTop":4,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.7},"children":"六爻、梅花、周易三式"}]
 9:["$","a","/fengshui",{"href":"/fengshui","className":"card","style":{"display":"block","padding":"13px 15px","textDecoration":"none","border":"1px solid var(--bdr)","borderRadius":"var(--r-sm)","background":"var(--bg-1)"},"children":[["$","div",null,{"style":{"fontSize":14.5,"fontWeight":600,"color":"var(--tx-0)","letterSpacing":0.4},"children":"住宅风水"}],["$","div",null,{"style":{"marginTop":4,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.7},"children":"玄空飞星与八宅"}]]}]
 a:["$","a","/xiang",{"href":"/xiang","className":"card","style":{"display":"block","padding":"13px 15px","textDecoration":"none","border":"1px solid var(--bdr)","borderRadius":"var(--r-sm)","background":"var(--bg-1)"},"children":[["$","div",null,{"style":{"fontSize":14.5,"fontWeight":600,"color":"var(--tx-0)","letterSpacing":0.4},"children":"麻衣神相"}],["$","div",null,{"style":{"marginTop":4,"fontSize":11.5,"color":"var(--tx-3)","lineHeight":1.7},"children":"相术原文与判读"}]]}]
@@ -36,11 +37,11 @@ d:["$","$L19",null,{}]
 e:["$","$L1a",null,{}]
 10:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 13:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-15:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L20",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"DIAGNOSE · 辨证问诊"}],["$","h1",null,{"className":"page-h1","children":"在线辨证参考"}],["$","p",null,{"className":"page-lede","children":"先填写主要情况，再由对话逐步追问梳理；结论只作方向参考，参考方须经执业医师复核。"}],["$","$L21",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2wcmpr8g89_ym.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0qtl3jru-hsmq.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/16hid-h-sf0_s.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/19y53fh2tae7d.js","async":true,"nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
-16:["$","$1","h",{"children":[null,["$","$L26",null,{"children":"$L27"}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":"$L2a"}]}],null]}],null]}]
+15:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L21",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"DIAGNOSE · 辨证问诊"}],["$","h1",null,{"className":"page-h1","children":"在线辨证参考"}],["$","p",null,{"className":"page-lede","children":"先填写主要情况，再由对话逐步追问梳理；结论只作方向参考，参考方须经执业医师复核。"}],["$","$L22",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1t_f26a6-2ot4.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0qtl3jru-hsmq.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/2wcmpr8g89_ym.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/3cle-r3cw9ib_.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/_next/static/chunks/2vu87x08j8bfu.js","async":true,"nonce":"$undefined"}]],["$","$L23",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
+16:["$","$1","h",{"children":[null,["$","$L27",null,{"children":"$L28"}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":"$L2b"}]}],null]}],null]}]
 18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3jcfo8_s641fu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 11:C
-27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-2b:I[27201,["$2"],"IconMark"]
-24:null
-2a:[["$","title","0",{"children":"在线辨证 · 人纪医馆"}],["$","meta","1",{"name":"description","content":"填写主诉与十问，按八纲、脏腑、六经等框架梳理辨证方向；仅供学习与健康参考，不替代医师面诊。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"天纪术数 · 人纪中医"}],["$","meta","6",{"property":"og:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],["$","meta","8",{"property":"og:site_name","content":"天纪人纪"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"天纪术数 · 人纪中医"}],["$","meta","13",{"name":"twitter:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L2b","16",{}]]
+28:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+2c:I[27201,["$2"],"IconMark"]
+25:null
+2b:[["$","title","0",{"children":"在线辨证 · 人纪医馆"}],["$","meta","1",{"name":"description","content":"填写主诉与十问，按八纲、脏腑、六经等框架梳理辨证方向；仅供学习与健康参考，不替代医师面诊。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"天纪术数 · 人纪中医"}],["$","meta","6",{"property":"og:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","meta","7",{"property":"og:url","content":"http://localhost:3000/"}],["$","meta","8",{"property":"og:site_name","content":"天纪人纪"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"天纪术数 · 人纪中医"}],["$","meta","13",{"name":"twitter:description","content":"传统术数排盘与中医辨证参考一体的传统文化站点"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L2c","16",{}]]
