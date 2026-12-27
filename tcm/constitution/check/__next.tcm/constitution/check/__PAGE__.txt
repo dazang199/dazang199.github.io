@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/17qkvzplm013m.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+e:"/_next/static/chunks/0ybnpcnu2rk1_.js"
+f:I[6433,["$3","$e"],"ModuleNav"]
+10:I[95638,["$3","$e"],"default"]
+11:I[97367,["$3"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3"],"$17"]
+19:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$Lf",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"TI ZHI · 倾向自测"}],["$","h1",null,{"className":"page-h1","children":"体质倾向自测"}],["$","p",null,{"className":"page-lede","children":"18 句话，按最近半年的实际感觉选「从不 / 偶尔 / 有时 / 经常 / 总是」。 答完给出九种体质的得分排序，告诉你先照顾哪一类，再一键排成一周的起居、饮食与按揉安排。 这是自我对照，不是体质判定；真要定体质，得靠舌脉与医师面诊。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L10",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0ybnpcnu2rk1_.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$8"}}]]
+b:[["children",{"s":"check","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$7","s":"$8"},"c":"$Qd"}]]
+9:[["children",{"s":"constitution","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"tcm","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"体质倾向自测 · 18 题对照九种体质｜人纪医馆"}],["$","meta","1",{"name":"description","content":"18 道大白话题，按九种体质的常见表现给倾向排序：答完直接看最偏向哪几类、分数高低一眼可见，可一键带进七日调养计划。只作自我对照，不做体质判定，也不替代面诊。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"https://dazang199.github.io/tcm/constitution/check/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"体质倾向自测 · 18 题对照九种体质｜人纪医馆"}],["$","meta","6",{"property":"og:description","content":"18 道大白话题，按九种体质的常见表现给倾向排序：答完直接看最偏向哪几类、分数高低一眼可见，可一键带进七日调养计划。只作自我对照，不做体质判定，也不替代面诊。"}],["$","meta","7",{"property":"og:site_name","content":"天纪人纪"}],["$","meta","8",{"property":"og:locale","content":"zh_CN"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"体质倾向自测 · 18 题对照九种体质｜人纪医馆"}],["$","meta","12",{"name":"twitter:description","content":"18 道大白话题，按九种体质的常见表现给倾向排序：答完直接看最偏向哪几类、分数高低一眼可见，可一键带进七日调养计划。只作自我对照，不做体质判定，也不替代面诊。"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","14",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","15",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$8"}},"a":"$@1b","u":"$@1c","b":"R1ckg92Xa4ZmkDDd91dyx"}
+13:null
+1c:true
+8:300
+8:C
+1b:0
+c:"$undefined"
+a:"$undefined"
+6:"$undefined"
+1a:"$undefined"
+14:"$undefined"
