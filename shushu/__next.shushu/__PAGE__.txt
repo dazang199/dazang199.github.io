@@ -2,7 +2,7 @@
 3:"/_next/static/chunks/17qkvzplm013m.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
-9:"/_next/static/chunks/2rb72173juqjc.js"
+9:"/_next/static/chunks/2wexk6msefccv.js"
 a:I[6433,["$3","$9"],"ModuleNav"]
 b:I[39702,["$3","$9"],"ShushuList"]
 12:"ViewportBoundary"
@@ -21,7 +21,7 @@ b:I[39702,["$3","$9"],"ShushuList"]
 c:["$","$L1b",null,{}]
 d:["$","$L1c",null,{}]
 e:["$","div",null,{"style":{"marginTop":30,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"全部排盘在本机浏览器与本站服务端完成，不上传生辰数据、不需要 Key；卦例只存本机 localStorage，可随时导出或清除。各页均标明所用口径与流派差异，缺项如实标注，不做推测性补写。"}]
-f:["$","script","script-0",{"src":"/_next/static/chunks/2rb72173juqjc.js","async":true}]
+f:["$","script","script-0",{"src":"/_next/static/chunks/2wexk6msefccv.js","async":true}]
 10:["$","$L1d",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
 1a:true
 7:300
