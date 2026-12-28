@@ -16,10 +16,10 @@
 1d:I[35779,["$2"],"HomeReturn"]
 1e:I[71691,["$2"],"BackToTop"]
 1f:"/_next/static/chunks/1b25w49gzruk1.js"
-20:"/_next/static/chunks/05niu24che7l2.js"
+20:"/_next/static/chunks/09shzcv98gb82.js"
 21:"/_next/static/chunks/28wzh01j62zx9.js"
-22:"/_next/static/chunks/09shzcv98gb82.js"
-23:"/_next/static/chunks/2wtpwdysytnvw.js"
+22:"/_next/static/chunks/05niu24che7l2.js"
+23:"/_next/static/chunks/40po0wx2agokm.js"
 24:I[6433,["$2","$1f","$20","$21","$22","$23"],"ModuleNav"]
 25:I[82325,["$2","$1f","$20","$21","$22","$23"],"default"]
 26:I[97367,["$2"],"OutletBoundary"]
@@ -40,7 +40,7 @@ f:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"bl
 12:["$","$L1e",null,{}]
 14:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 16:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L24",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"SEARCH · 全馆搜索"}],["$","h1",null,{"className":"page-h1","children":"一个框搜全馆"}],["$","p",null,{"className":"page-lede","children":["不用先想\"这属于哪个库\"：症状、证型、方名、药名、穴位、条文、病案、化验指标，一起搜， 按辨证 / 典籍 / 方药 / 穴位 / 病案 / 调养 / 安全 / 速查 分组直接跳转。当前索引 ",823," 条。"]}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L25",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1b25w49gzruk1.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/05niu24che7l2.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/28wzh01j62zx9.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/2wtpwdysytnvw.js","async":true,"nonce":"$undefined"}]],["$","$L26",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]]}]
+19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L24",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"SEARCH · 全馆搜索"}],["$","h1",null,{"className":"page-h1","children":"一个框搜全馆"}],["$","p",null,{"className":"page-lede","children":["不用先想\"这属于哪个库\"：症状、证型、方名、药名、穴位、条文、病案、化验指标，一起搜， 按辨证 / 典籍 / 方药 / 穴位 / 病案 / 调养 / 安全 / 速查 分组直接跳转。当前索引 ",876," 条。"]}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L25",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1b25w49gzruk1.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/28wzh01j62zx9.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/05niu24che7l2.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/40po0wx2agokm.js","async":true,"nonce":"$undefined"}]],["$","$L26",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]]}]
 1a:["$","$1","h",{"children":[null,["$","$L2a",null,{"children":"$L2b"}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":"$L2e"}]}],null]}],null]}]
 1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_65s31de5n46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 17:C
