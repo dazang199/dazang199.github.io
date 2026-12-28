@@ -18,7 +18,7 @@
 1f:"/_next/static/chunks/0ib7au71cnfm8.js"
 20:"/_next/static/chunks/1hzi_qmzh3n2i.js"
 21:"/_next/static/chunks/09shzcv98gb82.js"
-22:"/_next/static/chunks/28wzh01j62zx9.js"
+22:"/_next/static/chunks/3wbw464mbj300.js"
 23:I[6433,["$2","$1f","$20","$21","$22"],"ModuleNav"]
 24:I[47384,["$2","$1f","$20","$21","$22"],"default"]
 25:I[97367,["$2"],"OutletBoundary"]
@@ -39,7 +39,7 @@ f:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"bl
 12:["$","$L1e",null,{}]
 14:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 16:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L23",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"QUIZ · 自测闯关"}],["$","h1",null,{"className":"page-h1","children":"辨证自测闯关"}],["$","p",null,{"className":"page-lede","children":"从规则、典籍、本草、方剂、穴位、体质条目派生选择题，答题后即时判对错、给解析并回链对应库；进度与错题留存本机。仅供学习自测，不构成诊断或处方。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L24",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0ib7au71cnfm8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1hzi_qmzh3n2i.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/28wzh01j62zx9.js","async":true,"nonce":"$undefined"}]],["$","$L25",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]]}]
+19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L23",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"QUIZ · 自测闯关"}],["$","h1",null,{"className":"page-h1","children":"辨证自测闯关"}],["$","p",null,{"className":"page-lede","children":"从规则、典籍、本草、方剂、穴位、体质条目派生选择题，答题后即时判对错、给解析并回链对应库；进度与错题留存本机。仅供学习自测，不构成诊断或处方。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L24",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0ib7au71cnfm8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1hzi_qmzh3n2i.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3wbw464mbj300.js","async":true,"nonce":"$undefined"}]],["$","$L25",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]]}]
 1a:["$","$1","h",{"children":[null,["$","$L29",null,{"children":"$L2a"}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":"$L2d"}]}],null]}],null]}]
 1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_65s31de5n46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 17:C

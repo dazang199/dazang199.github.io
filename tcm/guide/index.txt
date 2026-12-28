@@ -16,7 +16,7 @@
 1d:I[35779,["$2"],"HomeReturn"]
 1e:I[71691,["$2"],"BackToTop"]
 1f:"/_next/static/chunks/0829ln33054n5.js"
-20:"/_next/static/chunks/28wzh01j62zx9.js"
+20:"/_next/static/chunks/3wbw464mbj300.js"
 21:"/_next/static/chunks/09shzcv98gb82.js"
 22:I[6433,["$2","$1f","$20","$21"],"ModuleNav"]
 23:I[77518,["$2","$1f","$20","$21"],"default"]
@@ -38,7 +38,7 @@ f:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"bl
 12:["$","$L1e",null,{}]
 14:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 16:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L22",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"GUIDE · 对症速查"}],["$","h1",null,{"className":"page-h1","children":"症状方药对照速查"}],["$","p",null,{"className":"page-lede","children":"从常见表现出发，对照所属证型、治法方向、参考方、典籍依据与常用药；点链接直达对应库条目。仅供学习参考，不替代医师面诊。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L23",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0829ln33054n5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/28wzh01j62zx9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}]],["$","$L24",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]]}]
+19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L22",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"GUIDE · 对症速查"}],["$","h1",null,{"className":"page-h1","children":"症状方药对照速查"}],["$","p",null,{"className":"page-lede","children":"从常见表现出发，对照所属证型、治法方向、参考方、典籍依据与常用药；点链接直达对应库条目。仅供学习参考，不替代医师面诊。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L23",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0829ln33054n5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3wbw464mbj300.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/09shzcv98gb82.js","async":true,"nonce":"$undefined"}]],["$","$L24",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]]}]
 1a:["$","$1","h",{"children":[null,["$","$L28",null,{"children":"$L29"}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":"$L2c"}]}],null]}],null]}]
 1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_65s31de5n46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 17:C

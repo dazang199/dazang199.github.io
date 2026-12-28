@@ -16,7 +16,7 @@
 1d:I[35779,["$2"],"HomeReturn"]
 1e:I[71691,["$2"],"BackToTop"]
 1f:"/_next/static/chunks/06h745fjj2uvz.js"
-20:"/_next/static/chunks/3tc9klpcbp0l1.js"
+20:"/_next/static/chunks/1faah1ittzdjb.js"
 21:I[6433,["$2","$1f","$20"],"ModuleNav"]
 22:I[93041,["$2","$1f","$20"],"default"]
 23:I[97367,["$2"],"OutletBoundary"]
@@ -37,7 +37,7 @@ f:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"bl
 12:["$","$L1e",null,{}]
 14:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 16:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L21",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"QUICK · 三步自查"}],["$","h1",null,{"className":"page-h1","children":"三步找到方向"}],["$","p",null,{"className":"page-lede","children":"第一步选部位，第二步选表现（可多选），第三步直接看候选证型、治法、参考方与调养入口。不用懂术语，也不用注册。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L22",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/06h745fjj2uvz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3tc9klpcbp0l1.js","async":true,"nonce":"$undefined"}]],["$","$L23",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
+19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L21",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"QUICK · 三步自查"}],["$","h1",null,{"className":"page-h1","children":"三步找到方向"}],["$","p",null,{"className":"page-lede","children":"第一步选部位，第二步选表现（可多选），第三步直接看候选证型、治法、参考方与调养入口。不用懂术语，也不用注册。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L22",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/06h745fjj2uvz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1faah1ittzdjb.js","async":true,"nonce":"$undefined"}]],["$","$L23",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
 1a:["$","$1","h",{"children":[null,["$","$L27",null,{"children":"$L28"}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":"$L2b"}]}],null]}],null]}]
 1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_65s31de5n46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 17:C
