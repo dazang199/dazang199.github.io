@@ -16,7 +16,7 @@
 1d:I[35779,["$2"],"HomeReturn"]
 1e:I[71691,["$2"],"BackToTop"]
 1f:"/_next/static/chunks/323_574cysa5s.js"
-20:"/_next/static/chunks/0yof1j7igglsq.js"
+20:"/_next/static/chunks/0pjxkh_-lpe1k.js"
 21:I[6433,["$2","$1f","$20"],"ModuleNav"]
 22:I[74209,["$2","$1f","$20"],"default"]
 23:I[97367,["$2"],"OutletBoundary"]
@@ -37,7 +37,7 @@ f:["$","a","/shushu",{"href":"/shushu","className":"card","style":{"display":"bl
 12:["$","$L1e",null,{}]
 14:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 16:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L21",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"QI RI · 调养计划"}],["$","h1",null,{"className":"page-h1","children":"七日调养计划"}],["$","p",null,{"className":"page-lede","children":"知道自己偏什么体质、当下在哪个节气，就能排出一周该怎么做：早上怎么起、白天吃什么方向、晚上按哪里、练什么。 不写药方、不写克数，都是能今天就动手的小事；有明确不适还是要面诊。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L22",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/323_574cysa5s.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0yof1j7igglsq.js","async":true,"nonce":"$undefined"}]],["$","$L23",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
+19:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L21",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"QI RI · 调养计划"}],["$","h1",null,{"className":"page-h1","children":"七日调养计划"}],["$","p",null,{"className":"page-lede","children":"知道自己偏什么体质、当下在哪个节气，就能排出一周该怎么做：早上怎么起、白天吃什么方向、晚上按哪里、练什么。 不写药方、不写克数，都是能今天就动手的小事；有明确不适还是要面诊。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L22",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/323_574cysa5s.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0pjxkh_-lpe1k.js","async":true,"nonce":"$undefined"}]],["$","$L23",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
 1a:["$","$1","h",{"children":[null,["$","$L27",null,{"children":"$L28"}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":"$L2b"}]}],null]}],null]}]
 1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_65s31de5n46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 17:C
