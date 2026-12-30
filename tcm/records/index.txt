@@ -18,7 +18,7 @@ a:I[37457,["$2"],"default"]
 21:I[35779,["$2"],"HomeReturn"]
 22:I[71691,["$2"],"BackToTop"]
 23:I[70284,["$2"],"default"]
-24:"/_next/static/chunks/3umjks-bqcjk2.js"
+24:"/_next/static/chunks/3l5eyxa-j5rrg.js"
 25:I[6433,["$2","$24"],"ModuleNav"]
 26:I[36257,["$2","$24"],"default"]
 27:I[97367,["$2"],"OutletBoundary"]
@@ -41,7 +41,7 @@ f:["$","a","/gua",{"href":"/gua","className":"card","style":{"display":"block","
 16:["$","$L23",null,{}]
 18:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 1a:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1d:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L25",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"RECORDS · 我的记录"}],["$","h1",null,{"className":"page-h1","children":"我的记录"}],["$","p",null,{"className":"page-lede","children":"用过的东西别散在各页：辨证草稿、舌面记录、随访、闯关进度、塔罗历史，这里一次看全，可逐项或一键清空。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L26",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3umjks-bqcjk2.js","async":true,"nonce":"$undefined"}]],["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}]
+1d:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L25",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"RECORDS · 我的记录"}],["$","h1",null,{"className":"page-h1","children":"我的记录"}],["$","p",null,{"className":"page-lede","children":"用过的东西别散在各页：辨证草稿、舌面记录、随访、闯关进度、塔罗历史，这里一次看全，可逐项或一键清空。"}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L26",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3l5eyxa-j5rrg.js","async":true,"nonce":"$undefined"}]],["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}]
 1e:["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}]
 20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3yvcm48227fpa.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 1b:C
