@@ -1,33 +1,35 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/1fsoopvcxjry5.js"
+3:"/_next/static/chunks/0qapps7vfoncc.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 c:"/_next/static/chunks/0dn3u0o7n54e9.js"
-d:"/_next/static/chunks/2wbv0__dcsa5u.js"
+d:"/_next/static/chunks/1b8-6ro1qnjvj.js"
 e:I[6433,["$3","$c","$d"],"ModuleNav"]
-f:I[43652,["$3","$c","$d"],"default"]
-10:I[46149,["$3","$c","$d"],"default"]
-11:I[49976,["$3","$c","$d"],"default"]
-12:I[97367,["$3"],"OutletBoundary"]
-13:"$Sreact.suspense"
-16:"ViewportBoundary"
-17:I[97367,["$3"],"$16"]
-18:"MetadataBoundary"
+f:I[20610,["$3","$c","$d"],"default"]
+10:I[59309,["$3","$c","$d"],"default"]
+11:I[43652,["$3","$c","$d"],"default"]
+12:I[46149,["$3","$c","$d"],"default"]
+13:I[49976,["$3","$c","$d"],"default"]
+14:I[97367,["$3"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
 19:I[97367,["$3"],"$18"]
-1a:I[27201,["$3"],"IconMark"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3"],"$1a"]
+1c:I[27201,["$3"],"IconMark"]
 7:X
 a:X
 a:C
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$Le",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"TODAY · 今日一页"}],["$","h1",null,{"className":"page-h1","children":"今天这一页"}],["$","p",null,{"className":"page-lede","children":"不用挑、不用找：今天吃什么、练什么、按哪个穴，加上一条典籍条文，都在这一页。 做到的打个勾，记录只存本机；想改计划再去「七日调养」。"}],["$","$Lf",null,{}],["$","div",null,{"style":{"marginTop":18},"children":["$","$L10",null,{}]}],["$","$L11",null,{}],["$","div",null,{"style":{"marginTop":18,"display":"flex","gap":8,"flexWrap":"wrap"},"children":[["$","a",null,{"href":"/tcm/plan/","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"七日调养 →"}],["$","a",null,{"href":"/tcm/records/","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"我的记录 →"}],["$","a",null,{"href":"/tcm/gongfa/?fit=today","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"今天能练的功法 →"}],["$","a",null,{"href":"/tcm/jieqi/","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"这几天怎么养 →"}]]}],["$","div",null,{"style":{"marginTop":22,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"今日内容按节气与日期确定性生成，同一天打开都是同一份，不做个性化推断。 食疗、功法、穴位都只作日常调养参考；有明确病症、正在服药或属孕妇、儿童、老人，先问执业医师。"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0dn3u0o7n54e9.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2wbv0__dcsa5u.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$7"}}]]
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$Le",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"TODAY · 今日一页"}],["$","h1",null,{"className":"page-h1","children":"今天这一页"}],["$","p",null,{"className":"page-lede","children":"不用挑、不用找：今天吃什么、练什么、按哪个穴，加上一条典籍条文，都在这一页。 做到的打个勾，记录只存本机；想改计划再去「七日调养」。"}],["$","div",null,{"style":{"marginTop":10},"children":["$","$Lf",null,{}]}],["$","$L10",null,{}],["$","$L11",null,{}],["$","div",null,{"style":{"marginTop":18},"children":["$","$L12",null,{}]}],["$","$L13",null,{}],["$","div",null,{"style":{"marginTop":18,"display":"flex","gap":8,"flexWrap":"wrap"},"children":[["$","a",null,{"href":"/tcm/plan/","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"七日调养 →"}],["$","a",null,{"href":"/tcm/records/","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"我的记录 →"}],["$","a",null,{"href":"/tcm/gongfa/?fit=today","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"今天能练的功法 →"}],["$","a",null,{"href":"/tcm/jieqi/","className":"btn-ghost","style":{"fontSize":11.5,"padding":"7px 13px","textDecoration":"none"},"children":"这几天怎么养 →"}]]}],["$","div",null,{"style":{"marginTop":22,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"今日内容按节气与日期确定性生成，同一天打开都是同一份，不做个性化推断。 食疗、功法、穴位都只作日常调养参考；有明确病症、正在服药或属孕妇、儿童、老人，先问执业医师。"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0dn3u0o7n54e9.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1b8-6ro1qnjvj.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$7"}}]]
 8:[["children",{"s":"today","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
 1:[["children",{"s":"tcm","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e7","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12100e","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"今日一页 · 吃练按、今日一穴、今日条文 · 人纪医馆"}],["$","meta","1",{"name":"description","content":"医馆「今日一页」：今天吃什么、练什么、按哪个穴，配一条典籍条文与打卡入口。一天只需要打开这一页，全部只存本机。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"https://dazang199.github.io/tcm/today/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"今日一页 · 吃练按、今日一穴、今日条文 · 人纪医馆"}],["$","meta","6",{"property":"og:description","content":"医馆「今日一页」：今天吃什么、练什么、按哪个穴，配一条典籍条文与打卡入口。一天只需要打开这一页，全部只存本机。"}],["$","meta","7",{"property":"og:site_name","content":"人纪医馆"}],["$","meta","8",{"property":"og:locale","content":"zh_CN"}],["$","meta","9",{"property":"og:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"人纪医馆：三步自查、体质自测、七日调养计划与典籍本草方剂"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"今日一页 · 吃练按、今日一穴、今日条文 · 人纪医馆"}],["$","meta","16",{"name":"twitter:description","content":"医馆「今日一页」：今天吃什么、练什么、按哪个穴，配一条典籍条文与打卡入口。一天只需要打开这一页，全部只存本机。"}],["$","meta","17",{"name":"twitter:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","link","18",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","20",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$7"}},"a":"$@1c","u":"$@1d","b":"R1ckg92Xa4ZmkDDd91dyx"}
-14:null
-1d:true
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e7","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12100e","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"今日一页 · 吃练按、今日一穴、今日条文 · 人纪医馆"}],["$","meta","1",{"name":"description","content":"医馆「今日一页」：今天吃什么、练什么、按哪个穴，配一条典籍条文与打卡入口。一天只需要打开这一页，全部只存本机。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"https://dazang199.github.io/tcm/today/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"今日一页 · 吃练按、今日一穴、今日条文 · 人纪医馆"}],["$","meta","6",{"property":"og:description","content":"医馆「今日一页」：今天吃什么、练什么、按哪个穴，配一条典籍条文与打卡入口。一天只需要打开这一页，全部只存本机。"}],["$","meta","7",{"property":"og:site_name","content":"人纪医馆"}],["$","meta","8",{"property":"og:locale","content":"zh_CN"}],["$","meta","9",{"property":"og:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"人纪医馆：三步自查、体质自测、七日调养计划与典籍本草方剂"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"今日一页 · 吃练按、今日一穴、今日条文 · 人纪医馆"}],["$","meta","16",{"name":"twitter:description","content":"医馆「今日一页」：今天吃什么、练什么、按哪个穴，配一条典籍条文与打卡入口。一天只需要打开这一页，全部只存本机。"}],["$","meta","17",{"name":"twitter:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","link","18",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","20",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$7"}},"a":"$@1e","u":"$@1f","b":"R1ckg92Xa4ZmkDDd91dyx"}
+16:null
+1f:true
 7:300
 7:C
-1c:0
+1e:0
 9:"$undefined"
 6:"$undefined"
-1b:"$undefined"
-15:"$undefined"
+1d:"$undefined"
+17:"$undefined"
