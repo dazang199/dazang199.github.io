@@ -1,12 +1,12 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/21ckd6o5-kj5g.js"
+3:"/_next/static/chunks/16g2lzik6hjyz.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 9:"/_next/static/chunks/0dn3u0o7n54e9.js"
 a:"/_next/static/chunks/0rl3_3_-lzgcs.js"
-b:"/_next/static/chunks/0iequct09ha-o.js"
+b:"/_next/static/chunks/3obpw-g4ah3wz.js"
 c:"/_next/static/chunks/1d98hzrq_uhey.js"
-d:"/_next/static/chunks/20rwq78z2kpv8.js"
+d:"/_next/static/chunks/1skqdfrb5u0ez.js"
 e:I[6433,["$3","$9","$a","$b","$c","$d"],"ModuleNav"]
 f:I[59309,["$3","$9","$a","$b","$c","$d"],"default"]
 10:I[43652,["$3","$9","$a","$b","$c","$d"],"default"]
@@ -38,9 +38,9 @@ f:I[59309,["$3","$9","$a","$b","$c","$d"],"default"]
 1e:["$","div",null,{"style":{"marginTop":24,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"本馆内容依公版经典与规划教材整理，条文与方药标注出处；缺项如实标注，不做推测性补写。 辨证参考不构成医疗诊断，具体诊疗请前往正规医疗机构由执业医师面诊。"}]
 1f:["$","script","script-0",{"src":"/_next/static/chunks/0dn3u0o7n54e9.js","async":true}]
 20:["$","script","script-1",{"src":"/_next/static/chunks/0rl3_3_-lzgcs.js","async":true}]
-21:["$","script","script-2",{"src":"/_next/static/chunks/0iequct09ha-o.js","async":true}]
+21:["$","script","script-2",{"src":"/_next/static/chunks/3obpw-g4ah3wz.js","async":true}]
 22:["$","script","script-3",{"src":"/_next/static/chunks/1d98hzrq_uhey.js","async":true}]
-23:["$","script","script-4",{"src":"/_next/static/chunks/20rwq78z2kpv8.js","async":true}]
+23:["$","script","script-4",{"src":"/_next/static/chunks/1skqdfrb5u0ez.js","async":true}]
 24:["$","$L3f",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
 2e:true
 7:300
