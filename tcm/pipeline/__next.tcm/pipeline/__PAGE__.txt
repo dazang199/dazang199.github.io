@@ -2,29 +2,30 @@
 3:"/_next/static/chunks/1lo-t7x7h2i7r.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
-c:"/_next/static/chunks/3yvfhtt2oa-0_.js"
-d:I[6433,["$3","$c"],"ModuleNav"]
-e:I[5962,["$3","$c"],"default"]
-f:I[97367,["$3"],"OutletBoundary"]
-10:"$Sreact.suspense"
-13:"ViewportBoundary"
-14:I[97367,["$3"],"$13"]
-15:"MetadataBoundary"
-16:I[97367,["$3"],"$15"]
-17:I[27201,["$3"],"IconMark"]
+c:"/_next/static/chunks/02v5pjjowfb8w.js"
+d:"/_next/static/chunks/3obpw-g4ah3wz.js"
+e:I[6433,["$3","$c","$d"],"ModuleNav"]
+f:I[5962,["$3","$c","$d"],"default"]
+10:I[97367,["$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3"],"$16"]
+18:I[27201,["$3"],"IconMark"]
 7:X
 a:X
 a:C
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$Ld",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"CHAIN · 辨证一路通"}],["$","h1",null,{"className":"page-h1","children":"一个症状，走完一条链"}],["$","p",null,{"className":"page-lede","children":["前面几页是「一个框搜全馆」「按症状反查」，都停在「有哪些方向」；这一页把方向接着往下走——",["$","b",null,{"children":"证型 → 参考方 → 方中药味 → 典籍原文 → 今天能做的调养"}],"，一条链一次看完，不用来回切页面。 链子由站内 ",69," 条辨证规则、",55," 首方、",130," 味药拼出来， 不生成新内容；药味只作方向对照，剂量与处方一律由执业医师面诊核定。"]}],["$","div",null,{"style":{"marginTop":16},"children":["$","$Le",null,{}]}],["$","div",null,{"style":{"marginTop":24,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"同一条链上，方与药只是「书上这一类常用这个方向」，不是给个人的处方；同一症状可对应多个证型， 勾选主症只是帮你判断「像不像」，不能替代舌脉与面诊。孕哺期、儿童、高龄、慢病用药中，请先咨询医师。"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3yvfhtt2oa-0_.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$7"}}]]
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$Le",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"CHAIN · 辨证一路通"}],["$","h1",null,{"className":"page-h1","children":"一个症状，走完一条链"}],["$","p",null,{"className":"page-lede","children":["前面几页是「一个框搜全馆」「按症状反查」，都停在「有哪些方向」；这一页把方向接着往下走——",["$","b",null,{"children":"证型 → 参考方 → 方中药味 → 典籍原文 → 今天能做的调养"}],"，一条链一次看完，不用来回切页面。 链子由站内 ",69," 条辨证规则、",55," 首方、",130," 味药拼出来， 不生成新内容；药味只作方向对照，剂量与处方一律由执业医师面诊核定。"]}],["$","div",null,{"style":{"marginTop":16},"children":["$","$Lf",null,{}]}],["$","div",null,{"style":{"marginTop":24,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"同一条链上，方与药只是「书上这一类常用这个方向」，不是给个人的处方；同一症状可对应多个证型， 勾选主症只是帮你判断「像不像」，不能替代舌脉与面诊。孕哺期、儿童、高龄、慢病用药中，请先咨询医师。"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/02v5pjjowfb8w.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3obpw-g4ah3wz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$7"}}]]
 8:[["children",{"s":"pipeline","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
 1:[["children",{"s":"tcm","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e7","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12100e","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"辨证一路通 · 症状到方药穴一条链｜人纪医馆"}],["$","meta","1",{"name":"description","content":"写一个最难受的词，沿着「症状 → 证型（病机/治法）→ 参考方 → 方中药味 → 典籍原文 → 今天能做的穴位食疗功法」一条链走完；每步都标出处，药味只作方向、不给剂量，急症先就医。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"https://dazang199.github.io/tcm/pipeline/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"辨证一路通 · 症状到方药穴一条链｜人纪医馆"}],["$","meta","6",{"property":"og:description","content":"写一个最难受的词，沿着「症状 → 证型（病机/治法）→ 参考方 → 方中药味 → 典籍原文 → 今天能做的穴位食疗功法」一条链走完；每步都标出处，药味只作方向、不给剂量，急症先就医。"}],["$","meta","7",{"property":"og:site_name","content":"人纪医馆"}],["$","meta","8",{"property":"og:locale","content":"zh_CN"}],["$","meta","9",{"property":"og:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"人纪医馆：三步自查、体质自测、七日调养计划与典籍本草方剂"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"辨证一路通 · 症状到方药穴一条链｜人纪医馆"}],["$","meta","16",{"name":"twitter:description","content":"写一个最难受的词，沿着「症状 → 证型（病机/治法）→ 参考方 → 方中药味 → 典籍原文 → 今天能做的穴位食疗功法」一条链走完；每步都标出处，药味只作方向、不给剂量，急症先就医。"}],["$","meta","17",{"name":"twitter:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","link","18",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","20",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$7"}},"a":"$@19","u":"$@1a","b":"R1ckg92Xa4ZmkDDd91dyx"}
-11:null
-1a:true
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e7","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#12100e","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"辨证一路通 · 症状到方药穴一条链｜人纪医馆"}],["$","meta","1",{"name":"description","content":"写一个最难受的词，沿着「症状 → 证型（病机/治法）→ 参考方 → 方中药味 → 典籍原文 → 今天能做的穴位食疗功法」一条链走完；每步都标出处，药味只作方向、不给剂量，急症先就医。"}],["$","meta","2",{"name":"keywords","content":"紫微斗数, 八字, 六爻, 奇门遁甲, 大六壬, 梅花易数, 中医, 辨证, 伤寒论, 金匮要略, 本草, 方剂"}],["$","link","3",{"rel":"canonical","href":"https://dazang199.github.io/tcm/pipeline/"}],["$","meta","4",{"name":"msvalidate.01","content":"808FFC6023A2C359B375DD860FEDA856"}],["$","meta","5",{"property":"og:title","content":"辨证一路通 · 症状到方药穴一条链｜人纪医馆"}],["$","meta","6",{"property":"og:description","content":"写一个最难受的词，沿着「症状 → 证型（病机/治法）→ 参考方 → 方中药味 → 典籍原文 → 今天能做的穴位食疗功法」一条链走完；每步都标出处，药味只作方向、不给剂量，急症先就医。"}],["$","meta","7",{"property":"og:site_name","content":"人纪医馆"}],["$","meta","8",{"property":"og:locale","content":"zh_CN"}],["$","meta","9",{"property":"og:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"人纪医馆：三步自查、体质自测、七日调养计划与典籍本草方剂"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"辨证一路通 · 症状到方药穴一条链｜人纪医馆"}],["$","meta","16",{"name":"twitter:description","content":"写一个最难受的词，沿着「症状 → 证型（病机/治法）→ 参考方 → 方中药味 → 典籍原文 → 今天能做的穴位食疗功法」一条链走完；每步都标出处，药味只作方向、不给剂量，急症先就医。"}],["$","meta","17",{"name":"twitter:image","content":"https://dazang199.github.io/og/tcm.png"}],["$","link","18",{"rel":"icon","href":"/favicon.ico?favicon.21bw95_g-izcp.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2iwvz6dc17qzb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","20",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$7"}},"a":"$@1a","u":"$@1b","b":"R1ckg92Xa4ZmkDDd91dyx"}
+12:null
+1b:true
 7:300
 7:C
-19:0
+1a:0
 9:"$undefined"
 6:"$undefined"
-18:"$undefined"
-12:"$undefined"
+19:"$undefined"
+13:"$undefined"

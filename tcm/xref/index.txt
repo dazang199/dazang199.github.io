@@ -20,7 +20,7 @@ c:I[37457,["$2"],"default"]
 23:I[35779,["$2"],"HomeReturn"]
 24:I[71691,["$2"],"BackToTop"]
 25:I[70284,["$2"],"default"]
-26:"/_next/static/chunks/118nrtm_v0be4.js"
+26:"/_next/static/chunks/3vuy26u_zpcfd.js"
 27:I[6433,["$2","$26"],"ModuleNav"]
 28:I[14796,["$2","$26"],"default"]
 29:I[97367,["$2"],"OutletBoundary"]
@@ -43,7 +43,7 @@ f:["$","a","/huangli",{"href":"/huangli","className":"card","style":{"display":"
 18:["$","$L25",null,{}]
 1a:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 1c:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1f:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L27",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"XREF · 方证穴对照"}],["$","h1",null,{"className":"page-h1","children":"从一首方，反着看回去"}],["$","p",null,{"className":"page-lede","children":["「辨证一路通」是从症状往下走，这一页反过来：",["$","b",null,{"children":"先挑一首熟悉的方"}],"， 看它在站内 ",55," 首方里属于哪个方向、对应哪些证型、拆开是哪几味药、配套哪些穴位与调养、书里原文怎么说。 适合已经听过某个方名、想弄明白「它到底治什么方向」的人。"]}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L28",null,{}]}],["$","div",null,{"style":{"marginTop":24,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"同一首方在不同证型里用量与加减差别很大，本页只列方名、组成与适应证方向，不给剂量； 同名中成药与汤剂也不等同。用药一律经执业医师面诊核定，孕哺期、儿童、慢病用药者尤其要先问。"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/118nrtm_v0be4.js","async":true,"nonce":"$undefined"}]],["$","$L29",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]]}]
+1f:["$","$1","c",{"children":[["$","main",null,{"className":"page-main","children":[["$","$L27",null,{"active":"tcm"}],["$","div",null,{"className":"eyebrow","children":"XREF · 方证穴对照"}],["$","h1",null,{"className":"page-h1","children":"从一首方，反着看回去"}],["$","p",null,{"className":"page-lede","children":["「辨证一路通」是从症状往下走，这一页反过来：",["$","b",null,{"children":"先挑一首熟悉的方"}],"， 看它在站内 ",55," 首方里属于哪个方向、对应哪些证型、拆开是哪几味药、配套哪些穴位与调养、书里原文怎么说。 适合已经听过某个方名、想弄明白「它到底治什么方向」的人。"]}],["$","div",null,{"style":{"marginTop":16},"children":["$","$L28",null,{}]}],["$","div",null,{"style":{"marginTop":24,"borderTop":"1px solid var(--bdr)","paddingTop":12,"fontSize":10.8,"color":"var(--tx-3)","lineHeight":1.9},"children":"同一首方在不同证型里用量与加减差别很大，本页只列方名、组成与适应证方向，不给剂量； 同名中成药与汤剂也不等同。用药一律经执业医师面诊核定，孕哺期、儿童、慢病用药者尤其要先问。"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3vuy26u_zpcfd.js","async":true,"nonce":"$undefined"}]],["$","$L29",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]]}]
 20:["$","$1","h",{"children":[null,["$","$L2d",null,{"children":"$L2e"}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2a",null,{"name":"Next.Metadata","children":"$L31"}]}],null]}],null]}]
 22:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ieyw53ayd6sg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 1d:C
